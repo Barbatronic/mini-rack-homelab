@@ -5,13 +5,13 @@
     "name": "VibeCAD",
     "version": "0.1.0"
   },
-  "savedAt": "2026-12-22T02:09:49.042Z",
+  "savedAt": "2026-12-22T22:50:36.800Z",
   "document": {
     "id": "doc-9jjol87y",
     "name": "HomeLab",
     "units": "mm",
     "createdAt": "2026-11-30T09:58:49.592Z",
-    "modifiedAt": "2026-12-22T02:09:49.042Z",
+    "modifiedAt": "2026-12-22T22:50:36.800Z",
     "parts": [
       {
         "id": "part-3wm4hsyy",
@@ -26817,7 +26817,7 @@
           },
           {
             "id": "po-se63slal",
-            "name": "Poche 2",
+            "name": "TrouOblong01",
             "type": "pocket",
             "params": {
               "sketchId": "sk-1u71y9h9",
@@ -26828,35 +26828,6 @@
             },
             "dependsOn": [
               "sk-1u71y9h9"
-            ]
-          },
-          {
-            "id": "pa-hhks9t44",
-            "name": "Répétition 1",
-            "type": "pattern",
-            "params": {
-              "sourceId": "po-se63slal",
-              "kind": "linear",
-              "axis": {
-                "kind": "axis",
-                "axis": "Y"
-              },
-              "count": 4,
-              "spacing": 40,
-              "angle": 360,
-              "reversed": false,
-              "second": {
-                "axis": {
-                  "kind": "axis",
-                  "axis": "Z"
-                },
-                "count": 5,
-                "spacing": 40,
-                "reversed": false
-              }
-            },
-            "dependsOn": [
-              "po-se63slal"
             ]
           },
           {
@@ -26874,14 +26845,14 @@
                 {
                   "id": "p1",
                   "type": "point",
-                  "x": 17.5,
-                  "y": -228
+                  "x": 17.499,
+                  "y": -188
                 },
                 {
                   "id": "p2",
                   "type": "point",
-                  "x": 17.5,
-                  "y": -218
+                  "x": 17.499,
+                  "y": -178
                 },
                 {
                   "id": "l1",
@@ -26892,14 +26863,14 @@
                 {
                   "id": "p3",
                   "type": "point",
-                  "x": 22.5,
-                  "y": -218
+                  "x": 22.499,
+                  "y": -178
                 },
                 {
                   "id": "p4",
                   "type": "point",
-                  "x": 22.5,
-                  "y": -228
+                  "x": 22.499,
+                  "y": -188
                 },
                 {
                   "id": "l2",
@@ -26910,20 +26881,20 @@
                 {
                   "id": "p5",
                   "type": "point",
-                  "x": 20,
-                  "y": -218
+                  "x": 19.999,
+                  "y": -178
                 },
                 {
                   "id": "p6",
                   "type": "point",
-                  "x": 22.5,
-                  "y": -218
+                  "x": 22.499,
+                  "y": -178
                 },
                 {
                   "id": "p7",
                   "type": "point",
-                  "x": 17.5,
-                  "y": -218
+                  "x": 17.499,
+                  "y": -178
                 },
                 {
                   "id": "a1",
@@ -26935,20 +26906,20 @@
                 {
                   "id": "p8",
                   "type": "point",
-                  "x": 20,
-                  "y": -228
+                  "x": 19.999,
+                  "y": -188
                 },
                 {
                   "id": "p9",
                   "type": "point",
-                  "x": 17.5,
-                  "y": -228
+                  "x": 17.499,
+                  "y": -188
                 },
                 {
                   "id": "p10",
                   "type": "point",
-                  "x": 22.5,
-                  "y": -228
+                  "x": 22.499,
+                  "y": -188
                 },
                 {
                   "id": "a2",
@@ -26960,8 +26931,8 @@
                 {
                   "id": "p11",
                   "type": "point",
-                  "x": 20,
-                  "y": -223
+                  "x": 19.999,
+                  "y": -183
                 },
                 {
                   "id": "p12",
@@ -27000,19 +26971,19 @@
                   "id": "p14",
                   "type": "point",
                   "x": 0,
-                  "y": -208
+                  "y": -198
                 },
                 {
                   "id": "p15",
                   "type": "point",
-                  "x": -2.5,
-                  "y": -208
+                  "x": 2.5,
+                  "y": -198
                 },
                 {
                   "id": "p16",
                   "type": "point",
-                  "x": 2.5,
-                  "y": -208
+                  "x": -2.5,
+                  "y": -198
                 },
                 {
                   "id": "a3",
@@ -27030,7 +27001,7 @@
                         {
                           "featureId": "po-se63slal",
                           "role": "side",
-                          "entityId": "a2"
+                          "entityId": "a1"
                         }
                       ]
                     }
@@ -27097,7 +27068,8 @@
                   "type": "pointLineDistance",
                   "point": "p1",
                   "line": "l2",
-                  "value": 5
+                  "value": 5,
+                  "offset": 7.56
                 },
                 {
                   "id": "k11",
@@ -27119,16 +27091,19 @@
                 },
                 {
                   "id": "k14",
-                  "type": "pointOn",
-                  "point": "p11",
-                  "curve": "l3"
+                  "type": "distanceY",
+                  "a": "p14",
+                  "b": "p5",
+                  "value": 20,
+                  "offset": -19.22
                 },
                 {
                   "id": "k15",
                   "type": "distanceX",
                   "a": "p14",
                   "b": "p5",
-                  "value": 20
+                  "value": 19.999,
+                  "offset": -18.75
                 }
               ]
             },
@@ -27139,7 +27114,7 @@
           },
           {
             "id": "po-9ape6snw",
-            "name": "Poche 3",
+            "name": "TrouOblong02",
             "type": "pocket",
             "params": {
               "sketchId": "sk-p1wpkow9",
@@ -27153,11 +27128,127 @@
             ]
           },
           {
-            "id": "pa-nw1miwx8",
+            "id": "fi-r4byl31l",
+            "name": "Congé 2",
+            "type": "fillet",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "po-9ape6snw",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "po-9ape6snw",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                }
+              ],
+              "radius": 1
+            },
+            "dependsOn": [
+              "ex-ny1j76cz",
+              "po-9ape6snw"
+            ]
+          },
+          {
+            "id": "fi-vklg7nrq",
+            "name": "Congé 3",
+            "type": "fillet",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "po-se63slal",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "po-se63slal",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    }
+                  ]
+                }
+              ],
+              "radius": 1
+            },
+            "dependsOn": [
+              "po-se63slal",
+              "ex-ny1j76cz"
+            ]
+          },
+          {
+            "id": "pa-ndqlk7yg",
+            "name": "Répétition 1",
+            "type": "pattern",
+            "params": {
+              "sourceId": "po-se63slal",
+              "extraSourceIds": [
+                "fi-vklg7nrq"
+              ],
+              "kind": "linear",
+              "axis": {
+                "kind": "axis",
+                "axis": "Y"
+              },
+              "count": 4,
+              "spacing": 40,
+              "angle": 360,
+              "reversed": false,
+              "second": {
+                "axis": {
+                  "kind": "axis",
+                  "axis": "Z"
+                },
+                "count": 5,
+                "spacing": 40,
+                "reversed": false
+              }
+            },
+            "dependsOn": [
+              "po-se63slal",
+              "fi-vklg7nrq"
+            ]
+          },
+          {
+            "id": "pa-s0hvbqqx",
             "name": "Répétition 2",
             "type": "pattern",
             "params": {
               "sourceId": "po-9ape6snw",
+              "extraSourceIds": [
+                "fi-r4byl31l"
+              ],
               "kind": "linear",
               "axis": {
                 "kind": "axis",
@@ -27172,7 +27263,37 @@
                   "kind": "axis",
                   "axis": "Z"
                 },
-                "count": 6,
+                "count": 5,
+                "spacing": 40,
+                "reversed": false
+              }
+            },
+            "dependsOn": [
+              "po-9ape6snw",
+              "fi-r4byl31l"
+            ]
+          },
+          {
+            "id": "pa-j3rx02ae",
+            "name": "Répétition 3",
+            "type": "pattern",
+            "params": {
+              "sourceId": "po-9ape6snw",
+              "kind": "linear",
+              "axis": {
+                "kind": "axis",
+                "axis": "Z"
+              },
+              "count": 2,
+              "spacing": 40,
+              "angle": 360,
+              "reversed": true,
+              "second": {
+                "axis": {
+                  "kind": "axis",
+                  "axis": "Y"
+                },
+                "count": 3,
                 "spacing": 40,
                 "reversed": false
               }
@@ -27182,8 +27303,8 @@
             ]
           },
           {
-            "id": "fi-9gbpii7j",
-            "name": "Congé 2",
+            "id": "fi-4u3v365l",
+            "name": "Congé 4",
             "type": "fillet",
             "params": {
               "edges": [
@@ -27194,89 +27315,7 @@
                       "role": "start"
                     },
                     {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 2
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 1
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "po-9ape6snw",
-                      "role": "side",
-                      "entityId": "l2"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "po-se63slal",
-                      "role": "side",
-                      "entityId": "l2"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 1
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 2
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
+                      "featureId": "pa-j3rx02ae",
                       "role": "side",
                       "entityId": "l2",
                       "index": 3
@@ -27290,10 +27329,52 @@
                       "role": "start"
                     },
                     {
-                      "featureId": "pa-nw1miwx8",
+                      "featureId": "pa-j3rx02ae",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-j3rx02ae",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 3
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-j3rx02ae",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-j3rx02ae",
                       "role": "side",
                       "entityId": "l2",
                       "index": 5
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
                     }
                   ]
                 },
@@ -27304,1499 +27385,10 @@
                       "role": "start"
                     },
                     {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 4
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 3
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 4
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
+                      "featureId": "pa-j3rx02ae",
                       "role": "side",
                       "entityId": "l2",
                       "index": 5
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 6
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 7
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 8
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 7
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 6
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 8
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 9
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 10
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 11
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 11
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 10
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 9
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "side",
-                      "entityId": "l3"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "fi-an1x52fi",
-                      "role": "blend",
-                      "index": 2
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "fi-an1x52fi",
-                      "role": "blend",
-                      "index": 1
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "side",
-                      "entityId": "l1"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "fi-an1x52fi",
-                      "role": "blend",
-                      "index": 0
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "side",
-                      "entityId": "l4"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "fi-an1x52fi",
-                      "role": "blend",
-                      "index": 3
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 12
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 13
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 18
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 18
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 18
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 14
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 19
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 19
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 19
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a2",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "a1",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "start"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 17
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 2
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 1
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "po-9ape6snw",
-                      "role": "side",
-                      "entityId": "l2"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 3
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 2
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 1
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "po-se63slal",
-                      "role": "side",
-                      "entityId": "l2"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 3
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 4
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 5
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 4
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 6
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 5
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 7
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 8
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 7
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 6
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 11
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 10
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 9
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 8
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 9
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 10
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 11
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 15
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 14
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 13
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 12
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 12
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 13
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 14
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 19
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 18
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l2",
-                      "index": 17
-                    },
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-hhks9t44",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 16
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 15
-                    }
-                  ]
-                },
-                {
-                  "faces": [
-                    {
-                      "featureId": "ex-ny1j76cz",
-                      "role": "end"
-                    },
-                    {
-                      "featureId": "pa-nw1miwx8",
-                      "role": "side",
-                      "entityId": "l1",
-                      "index": 16
                     }
                   ]
                 }
@@ -28805,12 +27397,53 @@
             },
             "dependsOn": [
               "ex-ny1j76cz",
-              "pa-nw1miwx8",
-              "po-9ape6snw",
-              "po-se63slal",
-              "pa-hhks9t44",
-              "fi-an1x52fi"
+              "pa-j3rx02ae"
             ]
+          },
+          {
+            "id": "mi-i7frw935",
+            "name": "Symétrie 1",
+            "type": "mirror",
+            "params": {
+              "source": {
+                "kind": "part"
+              },
+              "plane": {
+                "kind": "plane",
+                "plane": "XZ"
+              },
+              "keep": "opposite"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "sk-ig7f4cb3",
+            "name": "Esquisse 5",
+            "type": "sketch",
+            "visible": true,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "YZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": 100,
+                  "y": -205
+                },
+                {
+                  "id": "c1",
+                  "type": "circle",
+                  "center": "p1",
+                  "radius": 5
+                }
+              ],
+              "constraints": []
+            },
+            "dependsOn": []
           }
         ]
       }
