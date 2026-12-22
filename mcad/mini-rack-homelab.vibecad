@@ -5,13 +5,13 @@
     "name": "VibeCAD",
     "version": "0.1.0"
   },
-  "savedAt": "2026-12-07T22:37:51.595Z",
+  "savedAt": "2026-12-22T02:09:49.042Z",
   "document": {
     "id": "doc-9jjol87y",
     "name": "HomeLab",
     "units": "mm",
     "createdAt": "2026-11-30T09:58:49.592Z",
-    "modifiedAt": "2026-12-07T22:37:51.595Z",
+    "modifiedAt": "2026-12-22T02:09:49.042Z",
     "parts": [
       {
         "id": "part-3wm4hsyy",
@@ -19752,8 +19752,8 @@
           },
           {
             "id": "sk-vkc3z7so",
-            "type": "sketch",
             "name": "Esquisse 4",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -19971,67 +19971,67 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p10",
-                  "b": "p11",
-                  "id": "k1"
+                  "b": "p11"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p12",
-                  "b": "p13",
-                  "id": "k2"
+                  "b": "p13"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p14",
-                  "b": "p15",
-                  "id": "k3"
+                  "b": "p15"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p16",
-                  "b": "p9",
-                  "id": "k4"
+                  "b": "p9"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l5",
-                  "id": "k5"
+                  "line": "l5"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l7",
-                  "id": "k6"
+                  "line": "l7"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l6",
-                  "id": "k7"
+                  "line": "l6"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l8",
-                  "id": "k8"
+                  "line": "l8"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p1",
-                  "b": "p9",
-                  "id": "k9"
+                  "b": "p9"
                 },
                 {
+                  "id": "k10",
                   "type": "pointOn",
                   "point": "p13",
-                  "curve": "l3",
-                  "id": "k10"
+                  "curve": "l3"
                 },
                 {
+                  "id": "k11",
                   "type": "pointLineDistance",
                   "point": "p11",
                   "line": "l1",
-                  "value": 142,
-                  "id": "k11"
+                  "value": 142
                 }
               ]
             },
@@ -20041,8 +20041,8 @@
           },
           {
             "id": "ex-1pnvfyo9",
-            "type": "extrude",
             "name": "Extrusion 3",
+            "type": "extrude",
             "params": {
               "sketchId": "sk-vkc3z7so",
               "distance": 192,
@@ -20054,8 +20054,8 @@
           },
           {
             "id": "sk-5587pq0z",
-            "type": "sketch",
             "name": "Esquisse 5",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -20251,112 +20251,112 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p7",
-                  "id": "k1"
+                  "b": "p7"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p8",
-                  "b": "p9",
-                  "id": "k2"
+                  "b": "p9"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p10",
-                  "b": "p11",
-                  "id": "k3"
+                  "b": "p11"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p12",
-                  "b": "p5",
-                  "id": "k4"
+                  "b": "p5"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l3",
-                  "id": "k5"
+                  "line": "l3"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l5",
-                  "id": "k6"
+                  "line": "l5"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l4",
-                  "id": "k7"
+                  "line": "l4"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l6",
-                  "id": "k8"
+                  "line": "l6"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p5",
-                  "b": "p13",
-                  "id": "k9"
+                  "b": "p13"
                 },
                 {
+                  "id": "k10",
                   "type": "coincident",
                   "a": "p9",
-                  "b": "p14",
-                  "id": "k10"
+                  "b": "p14"
                 },
                 {
+                  "id": "k11",
                   "type": "coincident",
                   "a": "p7",
-                  "b": "p15",
-                  "id": "k11"
+                  "b": "p15"
                 },
                 {
+                  "id": "k12",
                   "type": "coincident",
                   "a": "p11",
-                  "b": "p16",
-                  "id": "k12"
+                  "b": "p16"
                 },
                 {
+                  "id": "k13",
                   "type": "midpoint",
                   "point": "p17",
-                  "line": "l7",
-                  "id": "k13"
+                  "line": "l7"
                 },
                 {
+                  "id": "k14",
                   "type": "midpoint",
                   "point": "p17",
-                  "line": "l8",
-                  "id": "k14"
+                  "line": "l8"
                 },
                 {
+                  "id": "k16",
                   "type": "length",
                   "line": "l4",
                   "value": 80.5,
-                  "id": "k16",
                   "offset": -18.54
                 },
                 {
+                  "id": "k17",
                   "type": "pointLineDistance",
                   "point": "p1",
                   "line": "l3",
                   "value": 3,
-                  "id": "k17",
                   "offset": 22.04
                 },
                 {
+                  "id": "k18",
                   "type": "length",
                   "line": "l5",
-                  "value": 133,
-                  "id": "k18"
+                  "value": 133
                 },
                 {
+                  "id": "k19",
                   "type": "pointLineDistance",
                   "point": "p1",
                   "line": "l4",
-                  "value": 4.5,
-                  "id": "k19"
+                  "value": 4.5
                 }
               ]
             },
@@ -20367,8 +20367,8 @@
           },
           {
             "id": "po-o19c3xxw",
-            "type": "pocket",
             "name": "Poche 2",
+            "type": "pocket",
             "params": {
               "sketchId": "sk-5587pq0z",
               "extent": {
@@ -20382,8 +20382,8 @@
           },
           {
             "id": "sk-9xj5os6i",
-            "type": "sketch",
             "name": "Esquisse 6",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -20502,66 +20502,66 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p5",
-                  "id": "k1"
+                  "b": "p5"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p7",
-                  "id": "k2"
+                  "b": "p7"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p8",
-                  "b": "p9",
-                  "id": "k3"
+                  "b": "p9"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p10",
-                  "b": "p3",
-                  "id": "k4"
+                  "b": "p3"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l2",
-                  "id": "k5"
+                  "line": "l2"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l4",
-                  "id": "k6"
+                  "line": "l4"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l3",
-                  "id": "k7"
+                  "line": "l3"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l5",
-                  "id": "k8"
+                  "line": "l5"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p3",
-                  "id": "k9"
+                  "b": "p3"
                 },
                 {
+                  "id": "k10",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p1",
-                  "id": "k10"
+                  "b": "p1"
                 },
                 {
+                  "id": "k11",
                   "type": "length",
                   "line": "l3",
-                  "value": 20,
-                  "id": "k11"
+                  "value": 20
                 }
               ]
             },
@@ -20572,8 +20572,8 @@
           },
           {
             "id": "po-z8rzzy6e",
-            "type": "pocket",
             "name": "Poche 3",
+            "type": "pocket",
             "params": {
               "sketchId": "sk-9xj5os6i",
               "extent": {
@@ -20588,8 +20588,8 @@
           },
           {
             "id": "ch-lbhl1a65",
-            "type": "chamfer",
             "name": "Chanfrein 3",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -20628,8 +20628,8 @@
           },
           {
             "id": "fi-h2k2kq3x",
-            "type": "fillet",
             "name": "Congé 1",
+            "type": "fillet",
             "params": {
               "edges": [
                 {
@@ -20697,8 +20697,8 @@
           },
           {
             "id": "ch-v5gs7pt0",
-            "type": "chamfer",
             "name": "Chanfrein 4",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -20726,8 +20726,8 @@
           },
           {
             "id": "fi-d8x888k4",
-            "type": "fillet",
             "name": "Congé 2",
+            "type": "fillet",
             "params": {
               "edges": [
                 {
@@ -20753,8 +20753,8 @@
           },
           {
             "id": "fi-svyem1vj",
-            "type": "fillet",
             "name": "Congé 3",
+            "type": "fillet",
             "params": {
               "edges": [
                 {
@@ -20781,8 +20781,8 @@
           },
           {
             "id": "sk-hd6juznn",
-            "type": "sketch",
             "name": "Esquisse 7",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -21033,151 +21033,151 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p3",
-                  "id": "k1"
+                  "b": "p3"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p5",
-                  "id": "k2"
+                  "b": "p5"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p7",
-                  "id": "k3"
+                  "b": "p7"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p8",
-                  "b": "p1",
-                  "id": "k4"
+                  "b": "p1"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l1",
-                  "id": "k5"
+                  "line": "l1"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l3",
-                  "id": "k6"
+                  "line": "l3"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l2",
-                  "id": "k7"
+                  "line": "l2"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l4",
-                  "id": "k8"
+                  "line": "l4"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p1",
-                  "b": "p9",
-                  "id": "k9"
+                  "b": "p9"
                 },
                 {
+                  "id": "k10",
                   "type": "coincident",
                   "a": "p5",
-                  "b": "p10",
-                  "id": "k10"
+                  "b": "p10"
                 },
                 {
+                  "id": "k11",
                   "type": "coincident",
                   "a": "p3",
-                  "b": "p11",
-                  "id": "k11"
+                  "b": "p11"
                 },
                 {
+                  "id": "k12",
                   "type": "coincident",
                   "a": "p7",
-                  "b": "p12",
-                  "id": "k12"
+                  "b": "p12"
                 },
                 {
+                  "id": "k13",
                   "type": "midpoint",
                   "point": "p13",
-                  "line": "l5",
-                  "id": "k13"
+                  "line": "l5"
                 },
                 {
+                  "id": "k14",
                   "type": "midpoint",
                   "point": "p13",
-                  "line": "l6",
-                  "id": "k14"
+                  "line": "l6"
                 },
                 {
+                  "id": "k15",
                   "type": "length",
                   "line": "l1",
-                  "value": 90,
-                  "id": "k15"
+                  "value": 90
                 },
                 {
+                  "id": "k16",
                   "type": "symmetric",
                   "a": "p14",
                   "b": "p17",
-                  "about": "p13",
-                  "id": "k16"
+                  "about": "p13"
                 },
                 {
+                  "id": "k17",
                   "type": "length",
                   "line": "l2",
-                  "value": 150,
-                  "id": "k17"
+                  "value": 150
                 },
                 {
+                  "id": "k18",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p18",
-                  "id": "k18"
+                  "b": "p18"
                 },
                 {
+                  "id": "k19",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p19",
-                  "id": "k19"
+                  "b": "p19"
                 },
                 {
+                  "id": "k20",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p20",
-                  "id": "k20"
+                  "b": "p20"
                 },
                 {
+                  "id": "k21",
                   "type": "coincident",
                   "a": "p1",
-                  "b": "p21",
-                  "id": "k21"
+                  "b": "p21"
                 },
                 {
+                  "id": "k22",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c1",
-                  "id": "k22"
+                  "b": "c1"
                 },
                 {
+                  "id": "k23",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c2",
-                  "id": "k23"
+                  "b": "c2"
                 },
                 {
+                  "id": "k24",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c3",
-                  "id": "k24"
+                  "b": "c3"
                 },
                 {
+                  "id": "k25",
                   "type": "diameter",
                   "circle": "c2",
-                  "value": 3.5,
-                  "id": "k25"
+                  "value": 3.5
                 }
               ]
             },
@@ -21188,8 +21188,8 @@
           },
           {
             "id": "po-u8q5t8m6",
-            "type": "pocket",
             "name": "Poche 4",
+            "type": "pocket",
             "params": {
               "sketchId": "sk-hd6juznn",
               "extent": {
@@ -21203,8 +21203,8 @@
           },
           {
             "id": "ch-5osn4yua",
-            "type": "chamfer",
             "name": "Chanfrein 5",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -21273,8 +21273,8 @@
           },
           {
             "id": "fi-zdkmspqn",
-            "type": "fillet",
             "name": "Congé 4",
+            "type": "fillet",
             "params": {
               "edges": [
                 {
@@ -21315,8 +21315,8 @@
           },
           {
             "id": "ch-8r3z0b2d",
-            "type": "chamfer",
             "name": "Chanfrein 6",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -21356,8 +21356,8 @@
           },
           {
             "id": "sk-zm1wasa9",
-            "type": "sketch",
             "name": "Esquisse 8",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -21754,258 +21754,258 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p8",
-                  "b": "p9",
-                  "id": "k1"
+                  "b": "p9"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p10",
-                  "b": "p11",
-                  "id": "k2"
+                  "b": "p11"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p12",
-                  "b": "p13",
-                  "id": "k3"
+                  "b": "p13"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p14",
-                  "b": "p7",
-                  "id": "k4"
+                  "b": "p7"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l4",
-                  "id": "k5"
+                  "line": "l4"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l6",
-                  "id": "k6"
+                  "line": "l6"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l5",
-                  "id": "k7"
+                  "line": "l5"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l7",
-                  "id": "k8"
+                  "line": "l7"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p7",
-                  "b": "p15",
-                  "id": "k9"
+                  "b": "p15"
                 },
                 {
+                  "id": "k10",
                   "type": "coincident",
                   "a": "p11",
-                  "b": "p16",
-                  "id": "k10"
+                  "b": "p16"
                 },
                 {
+                  "id": "k11",
                   "type": "coincident",
                   "a": "p9",
-                  "b": "p17",
-                  "id": "k11"
+                  "b": "p17"
                 },
                 {
+                  "id": "k12",
                   "type": "coincident",
                   "a": "p13",
-                  "b": "p18",
-                  "id": "k12"
+                  "b": "p18"
                 },
                 {
+                  "id": "k13",
                   "type": "midpoint",
                   "point": "p19",
-                  "line": "l8",
-                  "id": "k13"
+                  "line": "l8"
                 },
                 {
+                  "id": "k14",
                   "type": "midpoint",
                   "point": "p19",
-                  "line": "l9",
-                  "id": "k14"
+                  "line": "l9"
                 },
                 {
+                  "id": "k15",
                   "type": "pointOn",
                   "point": "p19",
-                  "curve": "axis-x",
-                  "id": "k15"
+                  "curve": "axis-x"
                 },
                 {
+                  "id": "k16",
                   "type": "pointLineDistance",
                   "point": "p19",
                   "line": "l1",
-                  "value": 39.7,
-                  "id": "k16"
+                  "value": 39.7
                 },
                 {
+                  "id": "k17",
                   "type": "pointLineDistance",
                   "point": "p1",
                   "line": "l5",
-                  "value": 5,
-                  "id": "k17"
+                  "value": 5
                 },
                 {
+                  "id": "k18",
                   "type": "pointLineDistance",
                   "point": "p3",
                   "line": "l6",
-                  "value": 8,
-                  "id": "k18"
+                  "value": 8
                 },
                 {
+                  "id": "k19",
                   "type": "coincident",
                   "a": "p21",
-                  "b": "p22",
-                  "id": "k19"
+                  "b": "p22"
                 },
                 {
+                  "id": "k20",
                   "type": "coincident",
                   "a": "p23",
-                  "b": "p24",
-                  "id": "k20"
+                  "b": "p24"
                 },
                 {
+                  "id": "k21",
                   "type": "coincident",
                   "a": "p25",
-                  "b": "p26",
-                  "id": "k21"
+                  "b": "p26"
                 },
                 {
+                  "id": "k22",
                   "type": "coincident",
                   "a": "p27",
-                  "b": "p20",
-                  "id": "k22"
+                  "b": "p20"
                 },
                 {
+                  "id": "k23",
                   "type": "horizontal",
-                  "line": "l10",
-                  "id": "k23"
+                  "line": "l10"
                 },
                 {
+                  "id": "k24",
                   "type": "horizontal",
-                  "line": "l12",
-                  "id": "k24"
+                  "line": "l12"
                 },
                 {
+                  "id": "k25",
                   "type": "vertical",
-                  "line": "l11",
-                  "id": "k25"
+                  "line": "l11"
                 },
                 {
+                  "id": "k26",
                   "type": "vertical",
-                  "line": "l13",
-                  "id": "k26"
+                  "line": "l13"
                 },
                 {
+                  "id": "k27",
                   "type": "coincident",
                   "a": "p20",
-                  "b": "p28",
-                  "id": "k27"
+                  "b": "p28"
                 },
                 {
+                  "id": "k28",
                   "type": "coincident",
                   "a": "p24",
-                  "b": "p29",
-                  "id": "k28"
+                  "b": "p29"
                 },
                 {
+                  "id": "k29",
                   "type": "coincident",
                   "a": "p22",
-                  "b": "p30",
-                  "id": "k29"
+                  "b": "p30"
                 },
                 {
+                  "id": "k30",
                   "type": "coincident",
                   "a": "p26",
-                  "b": "p31",
-                  "id": "k30"
+                  "b": "p31"
                 },
                 {
+                  "id": "k31",
                   "type": "midpoint",
                   "point": "p32",
-                  "line": "l14",
-                  "id": "k31"
+                  "line": "l14"
                 },
                 {
+                  "id": "k32",
                   "type": "midpoint",
                   "point": "p32",
-                  "line": "l15",
-                  "id": "k32"
+                  "line": "l15"
                 },
                 {
+                  "id": "k33",
                   "type": "coincident",
                   "a": "p19",
-                  "b": "p32",
-                  "id": "k33"
+                  "b": "p32"
                 },
                 {
+                  "id": "k34",
                   "type": "pointLineDistance",
                   "point": "p11",
                   "line": "l12",
-                  "value": 4,
-                  "id": "k34"
+                  "value": 4
                 },
                 {
+                  "id": "k35",
                   "type": "coincident",
                   "a": "p25",
-                  "b": "p33",
-                  "id": "k35"
+                  "b": "p33"
                 },
                 {
+                  "id": "k36",
                   "type": "coincident",
                   "a": "p23",
-                  "b": "p34",
-                  "id": "k36"
+                  "b": "p34"
                 },
                 {
+                  "id": "k37",
                   "type": "coincident",
                   "a": "p21",
-                  "b": "p35",
-                  "id": "k37"
+                  "b": "p35"
                 },
                 {
+                  "id": "k38",
                   "type": "coincident",
                   "a": "p20",
-                  "b": "p36",
-                  "id": "k38"
+                  "b": "p36"
                 },
                 {
+                  "id": "k39",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c3",
-                  "id": "k39"
+                  "b": "c3"
                 },
                 {
+                  "id": "k40",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c2",
-                  "id": "k40"
+                  "b": "c2"
                 },
                 {
+                  "id": "k41",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c1",
-                  "id": "k41"
+                  "b": "c1"
                 },
                 {
+                  "id": "k42",
                   "type": "diameter",
                   "circle": "c2",
-                  "value": 3.4,
-                  "id": "k42"
+                  "value": 3.4
                 },
                 {
+                  "id": "k43",
                   "type": "pointOn",
                   "point": "p7",
-                  "curve": "l13",
-                  "id": "k43"
+                  "curve": "l13"
                 }
               ]
             },
@@ -22015,8 +22015,8 @@
           },
           {
             "id": "po-0jbyxz3i",
-            "type": "pocket",
             "name": "Poche 5",
+            "type": "pocket",
             "params": {
               "sketchId": "sk-zm1wasa9",
               "extent": {
@@ -22030,8 +22030,8 @@
           },
           {
             "id": "ch-9y6yafpx",
-            "type": "chamfer",
             "name": "Chanfrein 7",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -23993,8 +23993,8 @@
           },
           {
             "id": "sk-n3plmyfz",
-            "type": "sketch",
             "name": "Esquisse 4",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -24221,172 +24221,172 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p3",
-                  "id": "k1"
+                  "b": "p3"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p5",
-                  "id": "k2"
+                  "b": "p5"
                 },
                 {
+                  "id": "k3",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p7",
-                  "id": "k3"
+                  "b": "p7"
                 },
                 {
+                  "id": "k4",
                   "type": "coincident",
                   "a": "p8",
-                  "b": "p1",
-                  "id": "k4"
+                  "b": "p1"
                 },
                 {
+                  "id": "k5",
                   "type": "horizontal",
-                  "line": "l1",
-                  "id": "k5"
+                  "line": "l1"
                 },
                 {
+                  "id": "k6",
                   "type": "horizontal",
-                  "line": "l3",
-                  "id": "k6"
+                  "line": "l3"
                 },
                 {
+                  "id": "k7",
                   "type": "vertical",
-                  "line": "l2",
-                  "id": "k7"
+                  "line": "l2"
                 },
                 {
+                  "id": "k8",
                   "type": "vertical",
-                  "line": "l4",
-                  "id": "k8"
+                  "line": "l4"
                 },
                 {
+                  "id": "k9",
                   "type": "coincident",
                   "a": "p1",
-                  "b": "p9",
-                  "id": "k9"
+                  "b": "p9"
                 },
                 {
+                  "id": "k10",
                   "type": "coincident",
                   "a": "p5",
-                  "b": "p10",
-                  "id": "k10"
+                  "b": "p10"
                 },
                 {
+                  "id": "k11",
                   "type": "coincident",
                   "a": "p3",
-                  "b": "p11",
-                  "id": "k11"
+                  "b": "p11"
                 },
                 {
+                  "id": "k12",
                   "type": "coincident",
                   "a": "p7",
-                  "b": "p12",
-                  "id": "k12"
+                  "b": "p12"
                 },
                 {
+                  "id": "k13",
                   "type": "midpoint",
                   "point": "p13",
-                  "line": "l5",
-                  "id": "k13"
+                  "line": "l5"
                 },
                 {
+                  "id": "k14",
                   "type": "midpoint",
                   "point": "p13",
-                  "line": "l6",
-                  "id": "k14"
+                  "line": "l6"
                 },
                 {
+                  "id": "k15",
                   "type": "pointOn",
                   "point": "p13",
-                  "curve": "axis-x",
-                  "id": "k15"
+                  "curve": "axis-x"
                 },
                 {
+                  "id": "k16",
                   "type": "length",
                   "line": "l3",
                   "value": 72,
-                  "id": "k16",
                   "offset": -16.27
                 },
                 {
+                  "id": "k17",
                   "type": "equal",
                   "a": "l2",
-                  "b": "l3",
-                  "id": "k17"
+                  "b": "l3"
                 },
                 {
+                  "id": "k18",
                   "type": "coincident",
                   "a": "p6",
-                  "b": "p14",
-                  "id": "k18"
+                  "b": "p14"
                 },
                 {
+                  "id": "k19",
                   "type": "coincident",
                   "a": "p4",
-                  "b": "p15",
-                  "id": "k19"
+                  "b": "p15"
                 },
                 {
+                  "id": "k20",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p16",
-                  "id": "k20"
+                  "b": "p16"
                 },
                 {
+                  "id": "k21",
                   "type": "coincident",
                   "a": "p1",
-                  "b": "p17",
-                  "id": "k21"
+                  "b": "p17"
                 },
                 {
+                  "id": "k22",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c3",
-                  "id": "k22"
+                  "b": "c3"
                 },
                 {
+                  "id": "k23",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c2",
-                  "id": "k23"
+                  "b": "c2"
                 },
                 {
+                  "id": "k24",
                   "type": "equal",
                   "a": "c4",
-                  "b": "c1",
-                  "id": "k24"
+                  "b": "c1"
                 },
                 {
+                  "id": "k25",
                   "type": "diameter",
                   "circle": "c2",
-                  "value": 4,
-                  "id": "k25"
+                  "value": 4
                 },
                 {
+                  "id": "k26",
                   "type": "coincident",
                   "a": "p13",
-                  "b": "p18",
-                  "id": "k26"
+                  "b": "p18"
                 },
                 {
+                  "id": "k27",
                   "type": "diameter",
                   "circle": "c5",
                   "value": 80,
-                  "id": "k27",
-                  "labelAngle": 31,
-                  "offset": 16.72
+                  "offset": 16.72,
+                  "labelAngle": 31
                 },
                 {
+                  "id": "k28",
                   "type": "pointLineDistance",
                   "point": "p7",
                   "line": "l7",
-                  "value": 8,
-                  "id": "k28"
+                  "value": 8
                 }
               ]
             },
@@ -24396,8 +24396,8 @@
           },
           {
             "id": "po-4g1dek2t",
-            "type": "pocket",
             "name": "Poche 2",
+            "type": "pocket",
             "params": {
               "sketchId": "sk-n3plmyfz",
               "extent": {
@@ -24411,8 +24411,8 @@
           },
           {
             "id": "ch-34g58rni",
-            "type": "chamfer",
             "name": "Chanfrein 3",
+            "type": "chamfer",
             "params": {
               "edges": [
                 {
@@ -24480,8 +24480,8 @@
           },
           {
             "id": "sk-q78ewd9u",
-            "type": "sketch",
             "name": "Esquisse 5",
+            "type": "sketch",
             "visible": false,
             "params": {
               "support": {
@@ -24536,16 +24536,16 @@
               ],
               "constraints": [
                 {
+                  "id": "k1",
                   "type": "pointOn",
                   "point": "p1",
-                  "curve": "axis-x",
-                  "id": "k1"
+                  "curve": "axis-x"
                 },
                 {
+                  "id": "k2",
                   "type": "coincident",
                   "a": "p2",
-                  "b": "p1",
-                  "id": "k2"
+                  "b": "p1"
                 }
               ]
             },
@@ -24556,8 +24556,8 @@
           },
           {
             "id": "ex-lt0odlbb",
-            "type": "extrude",
             "name": "Extrusion 3",
+            "type": "extrude",
             "params": {
               "sketchId": "sk-q78ewd9u",
               "distance": 3,
@@ -24569,8 +24569,8 @@
           },
           {
             "id": "mi-36q9dk4q",
-            "type": "mirror",
             "name": "Symétrie 1",
+            "type": "mirror",
             "params": {
               "source": {
                 "kind": "feature",
@@ -24587,6 +24587,4229 @@
             "dependsOn": [
               "po-4g1dek2t",
               "ex-lt0odlbb"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-77kn9793",
+        "name": "Façade 1U",
+        "color": "#f2f2f2",
+        "visible": true,
+        "material": "pla",
+        "make": "std-pla-black",
+        "paint": {
+          "faces": [
+            {
+              "ref": {
+                "featureId": "gr-sv6san44",
+                "role": "end",
+                "index": 0
+              },
+              "material": "std-pla-red"
+            }
+          ]
+        },
+        "folder": "dir-mb0p5vl6",
+        "features": [
+          {
+            "id": "sk-8js7i097",
+            "name": "Contour de la façade",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "XZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": -131,
+                  "y": -21.825
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": 131,
+                  "y": -21.825
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": 131,
+                  "y": 21.825
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": -131,
+                  "y": 21.825
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2"
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p2",
+                  "b": "p3"
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4"
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p4",
+                  "b": "p1"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "horizontal",
+                  "line": "l1"
+                },
+                {
+                  "id": "k2",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k3",
+                  "type": "vertical",
+                  "line": "l2"
+                },
+                {
+                  "id": "k4",
+                  "type": "vertical",
+                  "line": "l4"
+                },
+                {
+                  "id": "k5",
+                  "type": "length",
+                  "line": "l1",
+                  "value": 262
+                },
+                {
+                  "id": "k6",
+                  "type": "length",
+                  "line": "l4",
+                  "value": 43.65
+                },
+                {
+                  "id": "k7",
+                  "type": "distanceX",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 131
+                },
+                {
+                  "id": "k8",
+                  "type": "distanceY",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 21.825
+                }
+              ]
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "ex-c3gttxmr",
+            "name": "Plaque",
+            "type": "extrude",
+            "params": {
+              "sketchId": "sk-8js7i097",
+              "distance": 3,
+              "direction": "reversed"
+            },
+            "dependsOn": [
+              "sk-8js7i097"
+            ]
+          },
+          {
+            "id": "sk-75hdiqmm",
+            "name": "Esquisse 4",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "XZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": 131,
+                  "y": 21.825000762939453
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": -131,
+                  "y": 21.825000762939453
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-c3gttxmr",
+                          "role": "side",
+                          "entityId": "l3"
+                        },
+                        {
+                          "featureId": "ex-c3gttxmr",
+                          "role": "end"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": -131,
+                  "y": -21.825000762939453
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": 131,
+                  "y": -21.825000762939453
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-c3gttxmr",
+                          "role": "side",
+                          "entityId": "l1"
+                        },
+                        {
+                          "featureId": "ex-c3gttxmr",
+                          "role": "end"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": -131,
+                  "y": -21.825000763
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": 131,
+                  "y": -21.825000763
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p5",
+                  "b": "p6"
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": 131,
+                  "y": -21.825000763
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": 131,
+                  "y": 54.174999237
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p7",
+                  "b": "p8"
+                },
+                {
+                  "id": "p9",
+                  "type": "point",
+                  "x": 131,
+                  "y": 54.174999237
+                },
+                {
+                  "id": "p10",
+                  "type": "point",
+                  "x": -131,
+                  "y": 54.174999237
+                },
+                {
+                  "id": "l5",
+                  "type": "line",
+                  "a": "p9",
+                  "b": "p10"
+                },
+                {
+                  "id": "p11",
+                  "type": "point",
+                  "x": -131,
+                  "y": 54.174999237
+                },
+                {
+                  "id": "p12",
+                  "type": "point",
+                  "x": -131,
+                  "y": -21.825000763
+                },
+                {
+                  "id": "l6",
+                  "type": "line",
+                  "a": "p11",
+                  "b": "p12"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "coincident",
+                  "a": "p6",
+                  "b": "p7"
+                },
+                {
+                  "id": "k2",
+                  "type": "coincident",
+                  "a": "p8",
+                  "b": "p9"
+                },
+                {
+                  "id": "k3",
+                  "type": "coincident",
+                  "a": "p10",
+                  "b": "p11"
+                },
+                {
+                  "id": "k4",
+                  "type": "coincident",
+                  "a": "p12",
+                  "b": "p5"
+                },
+                {
+                  "id": "k5",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k6",
+                  "type": "horizontal",
+                  "line": "l5"
+                },
+                {
+                  "id": "k7",
+                  "type": "vertical",
+                  "line": "l4"
+                },
+                {
+                  "id": "k8",
+                  "type": "vertical",
+                  "line": "l6"
+                },
+                {
+                  "id": "k9",
+                  "type": "coincident",
+                  "a": "p3",
+                  "b": "p5"
+                },
+                {
+                  "id": "k10",
+                  "type": "pointOn",
+                  "point": "p1",
+                  "curve": "l4"
+                },
+                {
+                  "id": "k11",
+                  "type": "length",
+                  "line": "l4",
+                  "value": 76
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-c3gttxmr"
+            ]
+          },
+          {
+            "id": "ex-nmvujn0h",
+            "name": "Extrusion 3",
+            "type": "extrude",
+            "params": {
+              "sketchId": "sk-75hdiqmm",
+              "distance": 3,
+              "direction": "reversed"
+            },
+            "dependsOn": [
+              "sk-75hdiqmm"
+            ]
+          },
+          {
+            "id": "ch-qgd2ywjy",
+            "name": "Coins de la façade",
+            "type": "chamfer",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l1"
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l4"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l4"
+                    },
+                    {
+                      "featureId": "ex-nmvujn0h",
+                      "role": "side",
+                      "entityId": "l5"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-nmvujn0h",
+                      "role": "side",
+                      "entityId": "l5"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l1"
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                }
+              ],
+              "distance": 3
+            },
+            "dependsOn": [
+              "ex-c3gttxmr",
+              "ex-nmvujn0h"
+            ]
+          },
+          {
+            "id": "sk-t1la0kaq",
+            "name": "Contour de l'arrière",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "face",
+                "ref": {
+                  "featureId": "ex-c3gttxmr",
+                  "role": "start"
+                }
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": -110.7,
+                  "y": -20.825
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": 110.7,
+                  "y": -20.825
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": 110.7,
+                  "y": 20.825
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": -110.7,
+                  "y": 20.825
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2"
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p2",
+                  "b": "p3"
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4"
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p4",
+                  "b": "p1"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "horizontal",
+                  "line": "l1"
+                },
+                {
+                  "id": "k2",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k3",
+                  "type": "vertical",
+                  "line": "l2"
+                },
+                {
+                  "id": "k4",
+                  "type": "vertical",
+                  "line": "l4"
+                },
+                {
+                  "id": "k5",
+                  "type": "length",
+                  "line": "l1",
+                  "value": 221.4
+                },
+                {
+                  "id": "k6",
+                  "type": "length",
+                  "line": "l4",
+                  "value": 41.65
+                },
+                {
+                  "id": "k7",
+                  "type": "distanceX",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 110.7
+                },
+                {
+                  "id": "k8",
+                  "type": "distanceY",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 20.825
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-c3gttxmr"
+            ]
+          },
+          {
+            "id": "ex-g7qmbx36",
+            "name": "Arrière plein",
+            "type": "extrude",
+            "params": {
+              "sketchId": "sk-t1la0kaq",
+              "distance": 5,
+              "direction": "default"
+            },
+            "dependsOn": [
+              "sk-t1la0kaq"
+            ]
+          },
+          {
+            "id": "ch-uacokw4i",
+            "name": "Coins de l'arrière",
+            "type": "chamfer",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l1"
+                    },
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l3"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l3"
+                    },
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l4"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l4"
+                    },
+                    {
+                      "featureId": "ex-g7qmbx36",
+                      "role": "side",
+                      "entityId": "l1"
+                    }
+                  ]
+                }
+              ],
+              "distance": 3
+            },
+            "dependsOn": [
+              "ex-g7qmbx36"
+            ]
+          },
+          {
+            "id": "sk-k6k98lzi",
+            "name": "Trous de fixation",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "XZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": -122,
+                  "y": -15.875
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": -120,
+                  "y": -15.875
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": -120,
+                  "y": -18.625
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": -120,
+                  "y": -13.125
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": -122,
+                  "y": -13.125
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": -122,
+                  "y": -18.625
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p6",
+                  "b": "p3"
+                },
+                {
+                  "id": "a1",
+                  "type": "arc",
+                  "center": "p2",
+                  "start": "p3",
+                  "end": "p4"
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p4",
+                  "b": "p5"
+                },
+                {
+                  "id": "a2",
+                  "type": "arc",
+                  "center": "p1",
+                  "start": "p5",
+                  "end": "p6"
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": -122,
+                  "y": 15.875
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": -120,
+                  "y": 15.875
+                },
+                {
+                  "id": "p9",
+                  "type": "point",
+                  "x": -120,
+                  "y": 13.125
+                },
+                {
+                  "id": "p10",
+                  "type": "point",
+                  "x": -120,
+                  "y": 18.625
+                },
+                {
+                  "id": "p11",
+                  "type": "point",
+                  "x": -122,
+                  "y": 18.625
+                },
+                {
+                  "id": "p12",
+                  "type": "point",
+                  "x": -122,
+                  "y": 13.125
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p12",
+                  "b": "p9"
+                },
+                {
+                  "id": "a3",
+                  "type": "arc",
+                  "center": "p8",
+                  "start": "p9",
+                  "end": "p10"
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p10",
+                  "b": "p11"
+                },
+                {
+                  "id": "a4",
+                  "type": "arc",
+                  "center": "p7",
+                  "start": "p11",
+                  "end": "p12"
+                },
+                {
+                  "id": "p13",
+                  "type": "point",
+                  "x": 120,
+                  "y": -15.875
+                },
+                {
+                  "id": "p14",
+                  "type": "point",
+                  "x": 122,
+                  "y": -15.875
+                },
+                {
+                  "id": "p15",
+                  "type": "point",
+                  "x": 122,
+                  "y": -18.625
+                },
+                {
+                  "id": "p16",
+                  "type": "point",
+                  "x": 122,
+                  "y": -13.125
+                },
+                {
+                  "id": "p17",
+                  "type": "point",
+                  "x": 120,
+                  "y": -13.125
+                },
+                {
+                  "id": "p18",
+                  "type": "point",
+                  "x": 120,
+                  "y": -18.625
+                },
+                {
+                  "id": "l5",
+                  "type": "line",
+                  "a": "p18",
+                  "b": "p15"
+                },
+                {
+                  "id": "a5",
+                  "type": "arc",
+                  "center": "p14",
+                  "start": "p15",
+                  "end": "p16"
+                },
+                {
+                  "id": "l6",
+                  "type": "line",
+                  "a": "p16",
+                  "b": "p17"
+                },
+                {
+                  "id": "a6",
+                  "type": "arc",
+                  "center": "p13",
+                  "start": "p17",
+                  "end": "p18"
+                },
+                {
+                  "id": "p19",
+                  "type": "point",
+                  "x": 120,
+                  "y": 15.875
+                },
+                {
+                  "id": "p20",
+                  "type": "point",
+                  "x": 122,
+                  "y": 15.875
+                },
+                {
+                  "id": "p21",
+                  "type": "point",
+                  "x": 122,
+                  "y": 13.125
+                },
+                {
+                  "id": "p22",
+                  "type": "point",
+                  "x": 122,
+                  "y": 18.625
+                },
+                {
+                  "id": "p23",
+                  "type": "point",
+                  "x": 120,
+                  "y": 18.625
+                },
+                {
+                  "id": "p24",
+                  "type": "point",
+                  "x": 120,
+                  "y": 13.125
+                },
+                {
+                  "id": "l7",
+                  "type": "line",
+                  "a": "p24",
+                  "b": "p21"
+                },
+                {
+                  "id": "a7",
+                  "type": "arc",
+                  "center": "p20",
+                  "start": "p21",
+                  "end": "p22"
+                },
+                {
+                  "id": "l8",
+                  "type": "line",
+                  "a": "p22",
+                  "b": "p23"
+                },
+                {
+                  "id": "a8",
+                  "type": "arc",
+                  "center": "p19",
+                  "start": "p23",
+                  "end": "p24"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "horizontal",
+                  "line": "l1"
+                },
+                {
+                  "id": "k2",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a2"
+                },
+                {
+                  "id": "k3",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a1"
+                },
+                {
+                  "id": "k4",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a2"
+                },
+                {
+                  "id": "k5",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k6",
+                  "type": "radius",
+                  "circle": "a1",
+                  "value": 2.75
+                },
+                {
+                  "id": "k7",
+                  "type": "equal",
+                  "a": "a2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k8",
+                  "type": "distanceX",
+                  "a": "p1",
+                  "b": "p2",
+                  "value": 2
+                },
+                {
+                  "id": "k9",
+                  "type": "distanceX",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 122
+                },
+                {
+                  "id": "k10",
+                  "type": "distanceY",
+                  "a": "p1",
+                  "b": "origin",
+                  "value": 15.875
+                },
+                {
+                  "id": "k11",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k12",
+                  "type": "tangent",
+                  "a": "l3",
+                  "b": "a4"
+                },
+                {
+                  "id": "k13",
+                  "type": "tangent",
+                  "a": "l3",
+                  "b": "a3"
+                },
+                {
+                  "id": "k14",
+                  "type": "tangent",
+                  "a": "l4",
+                  "b": "a4"
+                },
+                {
+                  "id": "k15",
+                  "type": "tangent",
+                  "a": "l4",
+                  "b": "a3"
+                },
+                {
+                  "id": "k16",
+                  "type": "radius",
+                  "circle": "a3",
+                  "value": 2.75
+                },
+                {
+                  "id": "k17",
+                  "type": "equal",
+                  "a": "a4",
+                  "b": "a3"
+                },
+                {
+                  "id": "k18",
+                  "type": "distanceX",
+                  "a": "p7",
+                  "b": "p8",
+                  "value": 2
+                },
+                {
+                  "id": "k19",
+                  "type": "distanceX",
+                  "a": "p7",
+                  "b": "origin",
+                  "value": 122
+                },
+                {
+                  "id": "k20",
+                  "type": "distanceY",
+                  "a": "origin",
+                  "b": "p7",
+                  "value": 15.875
+                },
+                {
+                  "id": "k21",
+                  "type": "horizontal",
+                  "line": "l5"
+                },
+                {
+                  "id": "k22",
+                  "type": "tangent",
+                  "a": "l5",
+                  "b": "a6"
+                },
+                {
+                  "id": "k23",
+                  "type": "tangent",
+                  "a": "l5",
+                  "b": "a5"
+                },
+                {
+                  "id": "k24",
+                  "type": "tangent",
+                  "a": "l6",
+                  "b": "a6"
+                },
+                {
+                  "id": "k25",
+                  "type": "tangent",
+                  "a": "l6",
+                  "b": "a5"
+                },
+                {
+                  "id": "k26",
+                  "type": "radius",
+                  "circle": "a5",
+                  "value": 2.75
+                },
+                {
+                  "id": "k27",
+                  "type": "equal",
+                  "a": "a6",
+                  "b": "a5"
+                },
+                {
+                  "id": "k28",
+                  "type": "distanceX",
+                  "a": "p13",
+                  "b": "p14",
+                  "value": 2
+                },
+                {
+                  "id": "k29",
+                  "type": "distanceX",
+                  "a": "origin",
+                  "b": "p13",
+                  "value": 120
+                },
+                {
+                  "id": "k30",
+                  "type": "distanceY",
+                  "a": "p13",
+                  "b": "origin",
+                  "value": 15.875
+                },
+                {
+                  "id": "k31",
+                  "type": "horizontal",
+                  "line": "l7"
+                },
+                {
+                  "id": "k32",
+                  "type": "tangent",
+                  "a": "l7",
+                  "b": "a8"
+                },
+                {
+                  "id": "k33",
+                  "type": "tangent",
+                  "a": "l7",
+                  "b": "a7"
+                },
+                {
+                  "id": "k34",
+                  "type": "tangent",
+                  "a": "l8",
+                  "b": "a8"
+                },
+                {
+                  "id": "k35",
+                  "type": "tangent",
+                  "a": "l8",
+                  "b": "a7"
+                },
+                {
+                  "id": "k36",
+                  "type": "radius",
+                  "circle": "a7",
+                  "value": 2.75
+                },
+                {
+                  "id": "k37",
+                  "type": "equal",
+                  "a": "a8",
+                  "b": "a7"
+                },
+                {
+                  "id": "k38",
+                  "type": "distanceX",
+                  "a": "p19",
+                  "b": "p20",
+                  "value": 2
+                },
+                {
+                  "id": "k39",
+                  "type": "distanceX",
+                  "a": "origin",
+                  "b": "p19",
+                  "value": 120
+                },
+                {
+                  "id": "k40",
+                  "type": "distanceY",
+                  "a": "origin",
+                  "b": "p19",
+                  "value": 15.875
+                }
+              ]
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "po-llnqtz1y",
+            "name": "Trous oblongs",
+            "type": "pocket",
+            "params": {
+              "sketchId": "sk-k6k98lzi",
+              "extent": {
+                "kind": "throughAll"
+              },
+              "direction": "default"
+            },
+            "dependsOn": [
+              "sk-k6k98lzi"
+            ]
+          },
+          {
+            "id": "ch-928waugh",
+            "name": "Chanfrein 3",
+            "type": "chamfer",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l2"
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "ch-qgd2ywjy",
+                      "role": "blend",
+                      "index": 2
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "ex-nmvujn0h",
+                      "role": "side",
+                      "entityId": "l5"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "ch-qgd2ywjy",
+                      "role": "blend",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l4"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ch-qgd2ywjy",
+                      "role": "blend",
+                      "index": 0
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "side",
+                      "entityId": "l1"
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ch-qgd2ywjy",
+                      "role": "blend",
+                      "index": 3
+                    },
+                    {
+                      "featureId": "ex-c3gttxmr",
+                      "role": "end"
+                    }
+                  ]
+                }
+              ],
+              "distance": 0.4
+            },
+            "dependsOn": [
+              "ex-c3gttxmr",
+              "ch-qgd2ywjy",
+              "ex-nmvujn0h"
+            ]
+          },
+          {
+            "id": "sk-tjbctcpm",
+            "name": "Esquisse 5",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "face",
+                "ref": {
+                  "featureId": "ex-c3gttxmr",
+                  "role": "end"
+                }
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": 0,
+                  "y": 16.25
+                },
+                {
+                  "id": "stp1",
+                  "type": "stamp",
+                  "anchor": "p1",
+                  "name": "Kumiko asanoha 262 x 76 mm",
+                  "outline": "M -0.5 -0.14504 L 0.5 -0.14504 L 0.5 0.14504 L -0.5 0.14504 L -0.5 -0.14504 Z M -0.48473 0.0457 L -0.48473 0.06153 L -0.45731 0.06153 L -0.48473 0.0457 Z M -0.45731 -0.06153 L -0.48473 -0.06153 L -0.48473 -0.0457 L -0.45731 -0.06153 Z M -0.45731 -0.06764 L -0.48473 -0.08347 L -0.48473 -0.06764 L -0.45731 -0.06764 Z M 0.45731 -0.06764 L 0.48473 -0.06764 L 0.48473 -0.08347 L 0.45731 -0.06764 Z M 0.45731 -0.06153 L 0.48473 -0.0457 L 0.48473 -0.06153 L 0.45731 -0.06153 Z M 0.45731 0.06153 L 0.48473 0.06153 L 0.48473 0.0457 L 0.45731 0.06153 Z M 0.45731 0.06764 L 0.48473 0.08347 L 0.48473 0.06764 L 0.45731 0.06764 Z M -0.45731 0.06764 L -0.48473 0.06764 L -0.48473 0.08347 L -0.45731 0.06764 Z M -0.02742 -0.12611 L 0 -0.11028 L 0.02742 -0.12611 L -0.02742 -0.12611 Z M -0.00229 -0.10632 L -0.02971 -0.12215 L -0.00229 -0.07466 L -0.00229 -0.10632 Z M -0.00987 -0.06153 L -0.06471 -0.06153 L -0.03729 -0.0457 L -0.00987 -0.06153 Z M -0.035 -0.04173 L -0.035 -0.01007 L -0.00758 -0.05756 L -0.035 -0.04173 Z M -0.02742 0.00305 L 0 0.01888 L 0.02742 0.00305 L -0.02742 0.00305 Z M 0.04487 0.00702 L 0.07228 0.05451 L 0.07228 0.02285 L 0.04487 0.00702 Z M 0.07457 0.01888 L 0.10199 0.00305 L 0.04716 0.00305 L 0.07457 0.01888 Z M 0.10957 0.01007 L 0.08215 0.05756 L 0.10957 0.04173 L 0.10957 0.01007 Z M 0.11186 0.0457 L 0.08444 0.06153 L 0.13928 0.06153 L 0.11186 0.0457 Z M 0.13928 0.06764 L 0.08444 0.06764 L 0.11186 0.08347 L 0.13928 0.06764 Z M 0.10957 0.08743 L 0.08215 0.0716 L 0.10957 0.11909 L 0.10957 0.08743 Z M -0.32571 -0.12611 L -0.2983 -0.11028 L -0.27088 -0.12611 L -0.32571 -0.12611 Z M -0.29601 -0.07466 L -0.26859 -0.12215 L -0.29601 -0.10632 L -0.29601 -0.07466 Z M -0.29601 -0.02285 L -0.26859 -0.00702 L -0.29601 -0.05451 L -0.29601 -0.02285 Z M -0.32571 -0.00305 L -0.27088 -0.00305 L -0.2983 -0.01888 L -0.32571 -0.00305 Z M -0.32571 0.00305 L -0.2983 0.01888 L -0.27088 0.00305 L -0.32571 0.00305 Z M -0.29601 0.05451 L -0.26859 0.00702 L -0.29601 0.02285 L -0.29601 0.05451 Z M -0.26101 0.08347 L -0.23359 0.06764 L -0.28843 0.06764 L -0.26101 0.08347 Z M -0.18644 0.08347 L -0.15902 0.06764 L -0.21385 0.06764 L -0.18644 0.08347 Z M -0.17886 0.12215 L -0.15144 0.10632 L -0.15144 0.07466 L -0.17886 0.12215 Z M -0.17657 0.12611 L -0.12173 0.12611 L -0.14915 0.11028 L -0.17657 0.12611 Z M -0.41245 -0.08743 L -0.41245 -0.11909 L -0.43987 -0.0716 L -0.41245 -0.08743 Z M -0.43987 -0.05756 L -0.41245 -0.01007 L -0.41245 -0.04173 L -0.43987 -0.05756 Z M -0.41245 0.04173 L -0.41245 0.01007 L -0.43987 0.05756 L -0.41245 0.04173 Z M -0.41245 0.08743 L -0.43987 0.0716 L -0.41245 0.11909 L -0.41245 0.08743 Z M -0.38045 0.0716 L -0.40787 0.08743 L -0.40787 0.11909 L -0.38045 0.0716 Z M -0.37516 0.07466 L -0.40258 0.12215 L -0.37516 0.10632 L -0.37516 0.07466 Z M -0.37058 0.07466 L -0.37058 0.10632 L -0.34316 0.12215 L -0.37058 0.07466 Z M -0.33787 0.08743 L -0.36529 0.0716 L -0.33787 0.11909 L -0.33787 0.08743 Z M -0.30587 0.0716 L -0.33329 0.08743 L -0.33329 0.11909 L -0.30587 0.0716 Z M -0.30059 0.10632 L -0.30059 0.07466 L -0.328 0.12215 L -0.30059 0.10632 Z M -0.27088 0.12611 L -0.2983 0.11028 L -0.32571 0.12611 L -0.27088 0.12611 Z M -0.47715 -0.00702 L -0.44974 -0.02285 L -0.44974 -0.05451 L -0.47715 -0.00702 Z M -0.44745 -0.01888 L -0.47486 -0.00305 L -0.42003 -0.00305 L -0.44745 -0.01888 Z M -0.45502 0.0716 L -0.48244 0.08743 L -0.48244 0.11909 L -0.45502 0.0716 Z M -0.44974 0.10632 L -0.44974 0.07466 L -0.47715 0.12215 L -0.44974 0.10632 Z M -0.44516 0.07466 L -0.44516 0.10632 L -0.41774 0.12215 L -0.44516 0.07466 Z M -0.42003 0.12611 L -0.44745 0.11028 L -0.47486 0.12611 L -0.42003 0.12611 Z M -0.44974 0.02285 L -0.47715 0.00702 L -0.44974 0.05451 L -0.44974 0.02285 Z M -0.44516 0.02285 L -0.44516 0.05451 L -0.41774 0.00702 L -0.44516 0.02285 Z M -0.48244 0.01007 L -0.48244 0.04173 L -0.45502 0.05756 L -0.48244 0.01007 Z M -0.47486 0.00305 L -0.44745 0.01888 L -0.42003 0.00305 L -0.47486 0.00305 Z M -0.45502 -0.0716 L -0.48244 -0.11909 L -0.48244 -0.08743 L -0.45502 -0.0716 Z M -0.44974 -0.10632 L -0.47715 -0.12215 L -0.44974 -0.07466 L -0.44974 -0.10632 Z M -0.44516 -0.07466 L -0.41774 -0.12215 L -0.44516 -0.10632 L -0.44516 -0.07466 Z M -0.45502 -0.05756 L -0.48244 -0.04173 L -0.48244 -0.01007 L -0.45502 -0.05756 Z M -0.41774 -0.00702 L -0.4232 -0.01648 L -0.44516 -0.05451 L -0.44516 -0.02285 L -0.41774 -0.00702 Z M -0.42003 -0.12611 L -0.47486 -0.12611 L -0.44745 -0.11028 L -0.42003 -0.12611 Z M -0.40029 0.12611 L -0.34545 0.12611 L -0.37287 0.11028 L -0.40029 0.12611 Z M -0.40787 -0.04173 L -0.40787 -0.01007 L -0.38045 -0.05756 L -0.40787 -0.04173 Z M -0.36529 -0.05756 L -0.33787 -0.01007 L -0.33787 -0.04173 L -0.36529 -0.05756 Z M -0.33329 -0.04173 L -0.33329 -0.01007 L -0.30587 -0.05756 L -0.33329 -0.04173 Z M -0.29601 0.07466 L -0.29601 0.10632 L -0.26859 0.12215 L -0.29601 0.07466 Z M -0.40787 0.01007 L -0.40787 0.04173 L -0.38045 0.05756 L -0.38706 0.04611 L -0.40787 0.01007 Z M -0.37516 0.05451 L -0.37516 0.02285 L -0.40258 0.00702 L -0.37516 0.05451 Z M -0.37058 0.05451 L -0.34316 0.00702 L -0.37058 0.02285 L -0.37058 0.05451 Z M -0.30059 0.05451 L -0.30059 0.02285 L -0.328 0.00702 L -0.30059 0.05451 Z M -0.41016 0.0457 L -0.43758 0.06153 L -0.38274 0.06153 L -0.41016 0.0457 Z M -0.33558 0.0457 L -0.363 0.06153 L -0.30816 0.06153 L -0.33558 0.0457 Z M -0.33558 0.08347 L -0.30816 0.06764 L -0.363 0.06764 L -0.33558 0.08347 Z M -0.41016 0.08347 L -0.38274 0.06764 L -0.43758 0.06764 L -0.41016 0.08347 Z M -0.30587 0.05756 L -0.33329 0.01007 L -0.33329 0.04173 L -0.30587 0.05756 Z M -0.36529 0.05756 L -0.33787 0.04173 L -0.33787 0.01007 L -0.36529 0.05756 Z M -0.37287 -0.01888 L -0.40029 -0.00305 L -0.34545 -0.00305 L -0.37287 -0.01888 Z M -0.37058 -0.05451 L -0.37058 -0.02285 L -0.34316 -0.00702 L -0.37058 -0.05451 Z M -0.30059 -0.05451 L -0.328 -0.00702 L -0.30059 -0.02285 L -0.30059 -0.05451 Z M -0.40029 0.00305 L -0.37287 0.01888 L -0.34545 0.00305 L -0.40029 0.00305 Z M -0.37516 -0.05451 L -0.40258 -0.00702 L -0.37516 -0.02285 L -0.37516 -0.05451 Z M -0.37516 -0.07466 L -0.37516 -0.10632 L -0.40258 -0.12215 L -0.37516 -0.07466 Z M -0.37058 -0.07466 L -0.34316 -0.12215 L -0.37058 -0.10632 L -0.37058 -0.07466 Z M -0.40787 -0.11909 L -0.40787 -0.08743 L -0.38045 -0.0716 L -0.40787 -0.11909 Z M -0.33787 -0.11909 L -0.36529 -0.0716 L -0.33787 -0.08743 L -0.33787 -0.11909 Z M -0.33329 -0.11909 L -0.33329 -0.08743 L -0.30587 -0.0716 L -0.33329 -0.11909 Z M -0.43758 -0.06764 L -0.38274 -0.06764 L -0.41016 -0.08347 L -0.43758 -0.06764 Z M -0.363 -0.06764 L -0.30816 -0.06764 L -0.33558 -0.08347 L -0.363 -0.06764 Z M -0.30816 -0.06153 L -0.363 -0.06153 L -0.33558 -0.0457 L -0.30816 -0.06153 Z M -0.41016 -0.0457 L -0.38274 -0.06153 L -0.43758 -0.06153 L -0.41016 -0.0457 Z M -0.328 -0.12215 L -0.30059 -0.07466 L -0.30059 -0.10632 L -0.328 -0.12215 Z M -0.40029 -0.12611 L -0.37287 -0.11028 L -0.34545 -0.12611 L -0.40029 -0.12611 Z M -0.29072 0.0716 L -0.2633 0.11909 L -0.2633 0.08743 L -0.29072 0.0716 Z M -0.2313 0.0716 L -0.25872 0.08743 L -0.25872 0.11909 L -0.2313 0.0716 Z M -0.22601 0.07466 L -0.25343 0.12215 L -0.22601 0.10632 L -0.22601 0.07466 Z M -0.22143 0.07466 L -0.22143 0.10632 L -0.19402 0.12215 L -0.22143 0.07466 Z M -0.21615 0.0716 L -0.18873 0.11909 L -0.18873 0.08743 L -0.21615 0.0716 Z M -0.15673 0.0716 L -0.18415 0.08743 L -0.18415 0.11909 L -0.15673 0.0716 Z M -0.25114 0.12611 L -0.19631 0.12611 L -0.22372 0.11028 L -0.25114 0.12611 Z M -0.12173 -0.12611 L -0.17657 -0.12611 L -0.14915 -0.11028 L -0.12173 -0.12611 Z M -0.15144 -0.07466 L -0.15144 -0.10632 L -0.17886 -0.12215 L -0.15144 -0.07466 Z M -0.15144 -0.05451 L -0.17886 -0.00702 L -0.15144 -0.02285 L -0.15144 -0.05451 Z M -0.12173 0.00305 L -0.17657 0.00305 L -0.14915 0.01888 L -0.12173 0.00305 Z M -0.11944 0.00702 L -0.14686 0.02285 L -0.14686 0.05451 L -0.11944 0.00702 Z M -0.11415 0.01007 L -0.14157 0.05756 L -0.11415 0.04173 L -0.11415 0.01007 Z M -0.10957 0.01007 L -0.10957 0.04173 L -0.08215 0.05756 L -0.10957 0.01007 Z M -0.07686 0.02285 L -0.10428 0.00702 L -0.07686 0.05451 L -0.07686 0.02285 Z M -0.04487 0.00702 L -0.07228 0.02285 L -0.07228 0.05451 L -0.04487 0.00702 Z M -0.03958 0.01007 L -0.067 0.05756 L -0.03958 0.04173 L -0.03958 0.01007 Z M -0.00987 0.06153 L -0.03729 0.0457 L -0.06471 0.06153 L -0.00987 0.06153 Z M -0.035 0.04173 L -0.00758 0.05756 L -0.035 0.01007 L -0.035 0.04173 Z M -0.00229 0.02285 L -0.02971 0.00702 L -0.00229 0.05451 L -0.00229 0.02285 Z M -0.03729 0.08347 L -0.00987 0.06764 L -0.06471 0.06764 L -0.03729 0.08347 Z M -0.00758 0.0716 L -0.035 0.08743 L -0.035 0.11909 L -0.00758 0.0716 Z M -0.28843 -0.06764 L -0.23359 -0.06764 L -0.26101 -0.08347 L -0.28843 -0.06764 Z M -0.25872 -0.08743 L -0.2313 -0.0716 L -0.25872 -0.11909 L -0.25872 -0.08743 Z M -0.21385 -0.06764 L -0.15902 -0.06764 L -0.18644 -0.08347 L -0.21385 -0.06764 Z M -0.18415 -0.08743 L -0.15673 -0.0716 L -0.18415 -0.11909 L -0.18415 -0.08743 Z M -0.15144 0.02285 L -0.17886 0.00702 L -0.15144 0.05451 L -0.15144 0.02285 Z M -0.19631 -0.00305 L -0.22372 -0.01888 L -0.25114 -0.00305 L -0.19631 -0.00305 Z M -0.22601 0.02285 L -0.25343 0.00702 L -0.22601 0.05451 L -0.22601 0.02285 Z M -0.19402 0.00702 L -0.22143 0.02285 L -0.22143 0.05451 L -0.19402 0.00702 Z M -0.18873 0.01007 L -0.21615 0.05756 L -0.18873 0.04173 L -0.18873 0.01007 Z M -0.18415 0.01007 L -0.18415 0.04173 L -0.15673 0.05756 L -0.18415 0.01007 Z M -0.25872 0.01007 L -0.25872 0.04173 L -0.2313 0.05756 L -0.25872 0.01007 Z M -0.2633 0.01007 L -0.27116 0.02369 L -0.29072 0.05756 L -0.2633 0.04173 L -0.2633 0.01007 Z M -0.21385 0.06153 L -0.15902 0.06153 L -0.18644 0.0457 L -0.21385 0.06153 Z M -0.23359 0.06153 L -0.26101 0.0457 L -0.28843 0.06153 L -0.23359 0.06153 Z M -0.22372 0.01888 L -0.19631 0.00305 L -0.25114 0.00305 L -0.22372 0.01888 Z M -0.2633 -0.04173 L -0.29072 -0.05756 L -0.2633 -0.01007 L -0.2633 -0.04173 Z M -0.25872 -0.04173 L -0.25872 -0.01007 L -0.2313 -0.05756 L -0.25872 -0.04173 Z M -0.18873 -0.04173 L -0.21615 -0.05756 L -0.18873 -0.01007 L -0.18873 -0.04173 Z M -0.18415 -0.01007 L -0.18326 -0.0116 L -0.15673 -0.05756 L -0.18415 -0.04173 L -0.18415 -0.01007 Z M -0.22143 -0.05451 L -0.22143 -0.02285 L -0.19402 -0.00702 L -0.22143 -0.05451 Z M -0.22601 -0.05451 L -0.2397 -0.03081 L -0.25343 -0.00702 L -0.22601 -0.02285 L -0.22601 -0.05451 Z M -0.28843 -0.06153 L -0.26101 -0.0457 L -0.23359 -0.06153 L -0.28843 -0.06153 Z M -0.21385 -0.06153 L -0.18644 -0.0457 L -0.15902 -0.06153 L -0.21385 -0.06153 Z M -0.2633 -0.11909 L -0.27221 -0.10367 L -0.29072 -0.0716 L -0.2633 -0.08743 L -0.2633 -0.11909 Z M -0.22601 -0.10632 L -0.25343 -0.12215 L -0.22601 -0.07466 L -0.22601 -0.10632 Z M -0.19402 -0.12215 L -0.22143 -0.10632 L -0.22143 -0.07466 L -0.19402 -0.12215 Z M -0.18873 -0.11909 L -0.21615 -0.0716 L -0.18873 -0.08743 L -0.18873 -0.11909 Z M -0.19631 -0.12611 L -0.25114 -0.12611 L -0.22372 -0.11028 L -0.19631 -0.12611 Z M -0.11944 0.12215 L -0.14686 0.07466 L -0.14686 0.10632 L -0.11944 0.12215 Z M -0.11415 0.08743 L -0.14157 0.0716 L -0.11415 0.11909 L -0.11415 0.08743 Z M -0.10957 0.11909 L -0.08215 0.0716 L -0.10957 0.08743 L -0.10957 0.11909 Z M -0.07686 0.10632 L -0.07686 0.07466 L -0.10428 0.12215 L -0.07686 0.10632 Z M -0.04487 0.12215 L -0.07228 0.07466 L -0.07228 0.10632 L -0.04487 0.12215 Z M -0.04716 0.12611 L -0.07457 0.11028 L -0.10199 0.12611 L -0.04716 0.12611 Z M -0.08444 0.06764 L -0.13928 0.06764 L -0.11186 0.08347 L -0.08444 0.06764 Z M -0.067 0.0716 L -0.03958 0.11909 L -0.03958 0.08743 L -0.067 0.0716 Z M -0.11186 0.0457 L -0.13928 0.06153 L -0.08444 0.06153 L -0.11186 0.0457 Z M -0.14686 -0.10632 L -0.14686 -0.07466 L -0.11944 -0.12215 L -0.14686 -0.10632 Z M -0.10428 -0.12215 L -0.07686 -0.07466 L -0.07686 -0.10632 L -0.10428 -0.12215 Z M -0.07228 -0.10632 L -0.07228 -0.07466 L -0.04487 -0.12215 L -0.07228 -0.10632 Z M -0.11944 -0.00702 L -0.14686 -0.05451 L -0.14686 -0.02285 L -0.11944 -0.00702 Z M -0.11415 -0.01007 L -0.11415 -0.04173 L -0.14157 -0.05756 L -0.11415 -0.01007 Z M -0.10957 -0.01007 L -0.08215 -0.05756 L -0.10957 -0.04173 L -0.10957 -0.01007 Z M -0.03958 -0.01007 L -0.03958 -0.04173 L -0.067 -0.05756 L -0.03958 -0.01007 Z M -0.14915 -0.01888 L -0.17657 -0.00305 L -0.12173 -0.00305 L -0.14915 -0.01888 Z M -0.07457 -0.01888 L -0.10199 -0.00305 L -0.04716 -0.00305 L -0.07457 -0.01888 Z M -0.07457 0.01888 L -0.04716 0.00305 L -0.10199 0.00305 L -0.07457 0.01888 Z M -0.04487 -0.00702 L -0.07228 -0.05451 L -0.07228 -0.02285 L -0.04487 -0.00702 Z M -0.07686 -0.02285 L -0.07686 -0.05451 L -0.10428 -0.00702 L -0.07686 -0.02285 Z M -0.11186 -0.08347 L -0.13928 -0.06764 L -0.08444 -0.06764 L -0.11186 -0.08347 Z M -0.03958 -0.11909 L -0.067 -0.0716 L -0.03958 -0.08743 L -0.03958 -0.11909 Z M -0.03729 -0.08347 L -0.06471 -0.06764 L -0.00987 -0.06764 L -0.03729 -0.08347 Z M -0.00758 -0.0716 L -0.035 -0.11909 L -0.035 -0.08743 L -0.00758 -0.0716 Z M -0.08444 -0.06153 L -0.13928 -0.06153 L -0.11186 -0.0457 L -0.08444 -0.06153 Z M -0.10957 -0.08743 L -0.08215 -0.0716 L -0.10957 -0.11909 L -0.10957 -0.08743 Z M -0.11415 -0.11909 L -0.14157 -0.0716 L -0.11415 -0.08743 L -0.11415 -0.11909 Z M -0.10199 -0.12611 L -0.07457 -0.11028 L -0.04716 -0.12611 L -0.10199 -0.12611 Z M 0.035 0.11909 L 0.035 0.08743 L 0.00758 0.0716 L 0.035 0.11909 Z M 0.03958 0.11909 L 0.067 0.0716 L 0.03958 0.08743 L 0.03958 0.11909 Z M 0.02971 0.12215 L 0.00229 0.07466 L 0.00229 0.10632 L 0.02971 0.12215 Z M -0.02971 0.12215 L -0.00229 0.10632 L -0.00229 0.07466 L -0.02971 0.12215 Z M 0.07457 0.11028 L 0.04716 0.12611 L 0.10199 0.12611 L 0.07457 0.11028 Z M 0.02742 0.12611 L 0 0.11028 L -0.02742 0.12611 L 0.02742 0.12611 Z M 0.07686 0.10632 L 0.10428 0.12215 L 0.07686 0.07466 L 0.07686 0.10632 Z M 0.04487 0.12215 L 0.07228 0.10632 L 0.07228 0.07466 L 0.04487 0.12215 Z M 0.035 0.01007 L 0.00758 0.05756 L 0.035 0.04173 L 0.035 0.01007 Z M 0.03958 0.01007 L 0.03958 0.04173 L 0.067 0.05756 L 0.03958 0.01007 Z M 0.00987 0.06764 L 0.03729 0.08347 L 0.06471 0.06764 L 0.00987 0.06764 Z M 0.06471 0.06153 L 0.03729 0.0457 L 0.00987 0.06153 L 0.06471 0.06153 Z M 0.07686 0.02285 L 0.07686 0.05451 L 0.10428 0.00702 L 0.07686 0.02285 Z M 0.00229 0.02285 L 0.00229 0.05451 L 0.02971 0.00702 L 0.00229 0.02285 Z M 0.2313 -0.0716 L 0.25872 -0.08743 L 0.25872 -0.11909 L 0.2313 -0.0716 Z M 0.23359 -0.06764 L 0.28843 -0.06764 L 0.26101 -0.08347 L 0.23359 -0.06764 Z M 0.26101 -0.0457 L 0.28843 -0.06153 L 0.23359 -0.06153 L 0.26101 -0.0457 Z M 0.2633 -0.01007 L 0.29072 -0.05756 L 0.2633 -0.04173 L 0.2633 -0.01007 Z M 0.33329 -0.01007 L 0.33329 -0.04173 L 0.30587 -0.05756 L 0.33329 -0.01007 Z M 0.33787 -0.01007 L 0.36529 -0.05756 L 0.33787 -0.04173 L 0.33787 -0.01007 Z M 0.34316 -0.00702 L 0.37058 -0.02285 L 0.37058 -0.05451 L 0.34316 -0.00702 Z M 0.34545 -0.00305 L 0.40029 -0.00305 L 0.37287 -0.01888 L 0.34545 -0.00305 Z M 0.34545 0.00305 L 0.37287 0.01888 L 0.40029 0.00305 L 0.34545 0.00305 Z M 0.37516 0.05451 L 0.40258 0.00702 L 0.37516 0.02285 L 0.37516 0.05451 Z M 0.37516 0.10632 L 0.40258 0.12215 L 0.37516 0.07466 L 0.37516 0.10632 Z M 0.34545 0.12611 L 0.40029 0.12611 L 0.37287 0.11028 L 0.34545 0.12611 Z M 0.14157 -0.0716 L 0.11415 -0.11909 L 0.11415 -0.08743 L 0.14157 -0.0716 Z M 0.13928 -0.06764 L 0.11186 -0.08347 L 0.08444 -0.06764 L 0.13928 -0.06764 Z M 0.13928 -0.06153 L 0.08444 -0.06153 L 0.11186 -0.0457 L 0.13928 -0.06153 Z M 0.14157 -0.05756 L 0.11415 -0.04173 L 0.11415 -0.01007 L 0.14157 -0.05756 Z M 0.14686 -0.05451 L 0.11944 -0.00702 L 0.14686 -0.02285 L 0.14686 -0.05451 Z M 0.15144 -0.05451 L 0.15144 -0.02285 L 0.17886 -0.00702 L 0.15144 -0.05451 Z M 0.15673 -0.05756 L 0.18415 -0.01007 L 0.18415 -0.04173 L 0.15673 -0.05756 Z M 0.21615 -0.05756 L 0.18873 -0.04173 L 0.18873 -0.01007 L 0.21615 -0.05756 Z M 0.22143 -0.05451 L 0.19402 -0.00702 L 0.22143 -0.02285 L 0.22143 -0.05451 Z M 0.25114 -0.00305 L 0.22372 -0.01888 L 0.19631 -0.00305 L 0.25114 -0.00305 Z M 0.2313 0.05756 L 0.25872 0.04173 L 0.25872 0.01007 L 0.24759 0.02935 L 0.2313 0.05756 Z M 0.28843 0.06153 L 0.26101 0.0457 L 0.23359 0.06153 L 0.28843 0.06153 Z M 0.28843 0.06764 L 0.23359 0.06764 L 0.26101 0.08347 L 0.28843 0.06764 Z M 0.25872 0.11909 L 0.25872 0.08743 L 0.2313 0.0716 L 0.25872 0.11909 Z M 0.25343 0.12215 L 0.22601 0.07466 L 0.22601 0.10632 L 0.25343 0.12215 Z M 0.25114 0.12611 L 0.22372 0.11028 L 0.19631 0.12611 L 0.25114 0.12611 Z M 0.10957 -0.04173 L 0.08215 -0.05756 L 0.10957 -0.01007 L 0.10957 -0.04173 Z M 0.03729 -0.0457 L 0.06471 -0.06153 L 0.00987 -0.06153 L 0.03729 -0.0457 Z M -0.00229 -0.02285 L -0.00229 -0.05451 L -0.02971 -0.00702 L -0.00229 -0.02285 Z M 0.00229 -0.05451 L 0.00229 -0.02285 L 0.02971 -0.00702 L 0.00229 -0.05451 Z M 0.00758 -0.05756 L 0.035 -0.01007 L 0.035 -0.04173 L 0.00758 -0.05756 Z M 0.067 -0.05756 L 0.03958 -0.04173 L 0.03958 -0.01007 L 0.067 -0.05756 Z M 0.07228 -0.05451 L 0.04487 -0.00702 L 0.07228 -0.02285 L 0.07228 -0.05451 Z M 0.07686 -0.05451 L 0.07686 -0.02285 L 0.10428 -0.00702 L 0.07686 -0.05451 Z M -0.02742 -0.00305 L 0.02742 -0.00305 L 0 -0.01888 L -0.02742 -0.00305 Z M 0.07457 -0.01888 L 0.04716 -0.00305 L 0.10199 -0.00305 L 0.07457 -0.01888 Z M 0.02971 -0.12215 L 0.00229 -0.10632 L 0.00229 -0.07466 L 0.02971 -0.12215 Z M 0.035 -0.11909 L 0.00758 -0.0716 L 0.035 -0.08743 L 0.035 -0.11909 Z M 0.03958 -0.11909 L 0.03958 -0.08743 L 0.067 -0.0716 L 0.03958 -0.11909 Z M 0.07228 -0.10632 L 0.04487 -0.12215 L 0.07228 -0.07466 L 0.07228 -0.10632 Z M 0.10428 -0.12215 L 0.07686 -0.10632 L 0.07686 -0.07466 L 0.10428 -0.12215 Z M 0.10957 -0.08743 L 0.10957 -0.11909 L 0.08215 -0.0716 L 0.10957 -0.08743 Z M 0.06471 -0.06764 L 0.03729 -0.08347 L 0.00987 -0.06764 L 0.06471 -0.06764 Z M 0.07457 -0.11028 L 0.10199 -0.12611 L 0.04716 -0.12611 L 0.07457 -0.11028 Z M 0.12173 0.12611 L 0.17657 0.12611 L 0.14915 0.11028 L 0.12173 0.12611 Z M 0.14157 0.05756 L 0.11415 0.01007 L 0.11415 0.04173 L 0.14157 0.05756 Z M 0.18415 0.04173 L 0.18415 0.01007 L 0.15673 0.05756 L 0.18415 0.04173 Z M 0.21615 0.05756 L 0.18873 0.01007 L 0.18873 0.04173 L 0.21615 0.05756 Z M 0.21615 0.0716 L 0.18873 0.08743 L 0.18873 0.11909 L 0.21615 0.0716 Z M 0.22143 0.10632 L 0.22143 0.07466 L 0.19402 0.12215 L 0.22143 0.10632 Z M 0.14157 0.0716 L 0.11415 0.08743 L 0.11415 0.11909 L 0.14157 0.0716 Z M 0.18415 0.08743 L 0.15673 0.0716 L 0.18415 0.11909 L 0.18415 0.08743 Z M 0.15144 0.10632 L 0.17886 0.12215 L 0.15144 0.07466 L 0.15144 0.10632 Z M 0.11944 0.12215 L 0.14686 0.10632 L 0.14686 0.07466 L 0.11944 0.12215 Z M 0.15902 0.06153 L 0.21385 0.06153 L 0.18644 0.0457 L 0.15902 0.06153 Z M 0.21385 0.06764 L 0.15902 0.06764 L 0.18644 0.08347 L 0.21385 0.06764 Z M 0.22601 0.05451 L 0.22768 0.05162 L 0.25343 0.00702 L 0.22601 0.02285 L 0.22601 0.05451 Z M 0.14686 0.02285 L 0.11944 0.00702 L 0.14686 0.05451 L 0.14686 0.02285 Z M 0.12173 0.00305 L 0.14915 0.01888 L 0.17657 0.00305 L 0.12173 0.00305 Z M 0.22143 0.02285 L 0.19402 0.00702 L 0.22143 0.05451 L 0.22143 0.02285 Z M 0.15144 0.02285 L 0.15144 0.05451 L 0.17886 0.00702 L 0.15144 0.02285 Z M 0.12173 -0.00305 L 0.17657 -0.00305 L 0.14915 -0.01888 L 0.12173 -0.00305 Z M 0.22372 0.01888 L 0.25114 0.00305 L 0.19631 0.00305 L 0.22372 0.01888 Z M 0.25872 -0.04173 L 0.2313 -0.05756 L 0.25872 -0.01007 L 0.25872 -0.04173 Z M 0.22601 -0.05451 L 0.22601 -0.02285 L 0.25343 -0.00702 L 0.22601 -0.05451 Z M 0.14686 -0.10632 L 0.11944 -0.12215 L 0.14686 -0.07466 L 0.14686 -0.10632 Z M 0.15144 -0.07466 L 0.17886 -0.12215 L 0.15144 -0.10632 L 0.15144 -0.07466 Z M 0.18415 -0.08743 L 0.18415 -0.11909 L 0.15673 -0.0716 L 0.18415 -0.08743 Z M 0.21615 -0.0716 L 0.18873 -0.11909 L 0.18873 -0.08743 L 0.21615 -0.0716 Z M 0.22143 -0.10632 L 0.19402 -0.12215 L 0.22143 -0.07466 L 0.22143 -0.10632 Z M 0.22601 -0.10632 L 0.22601 -0.07466 L 0.25343 -0.12215 L 0.22601 -0.10632 Z M 0.19631 -0.12611 L 0.22372 -0.11028 L 0.25114 -0.12611 L 0.19631 -0.12611 Z M 0.21385 -0.06153 L 0.15902 -0.06153 L 0.18644 -0.0457 L 0.21385 -0.06153 Z M 0.15902 -0.06764 L 0.21385 -0.06764 L 0.18644 -0.08347 L 0.15902 -0.06764 Z M 0.14915 -0.11028 L 0.17657 -0.12611 L 0.12173 -0.12611 L 0.14915 -0.11028 Z M 0.2633 0.08743 L 0.2633 0.11909 L 0.29072 0.0716 L 0.2633 0.08743 Z M 0.30587 0.0716 L 0.33329 0.11909 L 0.33329 0.08743 L 0.30587 0.0716 Z M 0.33787 0.11909 L 0.36529 0.0716 L 0.33787 0.08743 L 0.33787 0.11909 Z M 0.37058 0.07466 L 0.34316 0.12215 L 0.37058 0.10632 L 0.37058 0.07466 Z M 0.30059 0.10632 L 0.328 0.12215 L 0.30059 0.07466 L 0.30059 0.10632 Z M 0.29601 0.07466 L 0.26859 0.12215 L 0.29601 0.10632 L 0.29601 0.07466 Z M 0.32571 0.12611 L 0.2983 0.11028 L 0.27088 0.12611 L 0.32571 0.12611 Z M 0.29601 0.05451 L 0.29601 0.02285 L 0.26859 0.00702 L 0.29601 0.05451 Z M 0.30059 0.05451 L 0.328 0.00702 L 0.30059 0.02285 L 0.30059 0.05451 Z M 0.37058 0.05451 L 0.37058 0.02285 L 0.34316 0.00702 L 0.37058 0.05451 Z M 0.29072 0.05756 L 0.2633 0.01007 L 0.2633 0.04173 L 0.29072 0.05756 Z M 0.33558 0.0457 L 0.30816 0.06153 L 0.363 0.06153 L 0.33558 0.0457 Z M 0.30816 0.06764 L 0.33558 0.08347 L 0.363 0.06764 L 0.30816 0.06764 Z M 0.36529 0.05756 L 0.33787 0.01007 L 0.33787 0.04173 L 0.36529 0.05756 Z M 0.30587 0.05756 L 0.33329 0.04173 L 0.33329 0.01007 L 0.30587 0.05756 Z M 0.29601 -0.05451 L 0.26859 -0.00702 L 0.29601 -0.02285 L 0.29601 -0.05451 Z M 0.32571 -0.00305 L 0.2983 -0.01888 L 0.27088 -0.00305 L 0.32571 -0.00305 Z M 0.27088 0.00305 L 0.2983 0.01888 L 0.32571 0.00305 L 0.27088 0.00305 Z M 0.30059 -0.02285 L 0.328 -0.00702 L 0.30059 -0.05451 L 0.30059 -0.02285 Z M 0.37287 -0.11028 L 0.40029 -0.12611 L 0.34545 -0.12611 L 0.37287 -0.11028 Z M 0.40258 -0.12215 L 0.37516 -0.10632 L 0.37516 -0.07466 L 0.40258 -0.12215 Z M 0.40787 -0.11909 L 0.38045 -0.0716 L 0.40787 -0.08743 L 0.40787 -0.11909 Z M 0.43758 -0.06764 L 0.41016 -0.08347 L 0.38274 -0.06764 L 0.43758 -0.06764 Z M 0.48244 -0.11909 L 0.45502 -0.0716 L 0.48244 -0.08743 L 0.48244 -0.11909 Z M 0.2983 -0.11028 L 0.32571 -0.12611 L 0.27088 -0.12611 L 0.2983 -0.11028 Z M 0.2633 -0.11909 L 0.2633 -0.08743 L 0.29072 -0.0716 L 0.2633 -0.11909 Z M 0.26859 -0.12215 L 0.29601 -0.07466 L 0.29601 -0.10632 L 0.26859 -0.12215 Z M 0.328 -0.12215 L 0.30059 -0.10632 L 0.30059 -0.07466 L 0.328 -0.12215 Z M 0.33329 -0.11909 L 0.30587 -0.0716 L 0.33329 -0.08743 L 0.33329 -0.11909 Z M 0.33787 -0.11909 L 0.33787 -0.08743 L 0.36529 -0.0716 L 0.33787 -0.11909 Z M 0.34316 -0.12215 L 0.37058 -0.07466 L 0.37058 -0.10632 L 0.34316 -0.12215 Z M 0.30816 -0.06764 L 0.363 -0.06764 L 0.33558 -0.08347 L 0.30816 -0.06764 Z M 0.33558 -0.0457 L 0.363 -0.06153 L 0.30816 -0.06153 L 0.33558 -0.0457 Z M 0.38274 0.06764 L 0.41016 0.08347 L 0.43758 0.06764 L 0.38274 0.06764 Z M 0.38045 0.0716 L 0.40787 0.11909 L 0.40787 0.08743 L 0.38045 0.0716 Z M 0.43987 0.0716 L 0.41245 0.08743 L 0.41245 0.11909 L 0.43987 0.0716 Z M 0.44516 0.10632 L 0.44516 0.07466 L 0.41774 0.12215 L 0.44516 0.10632 Z M 0.44974 0.07466 L 0.44974 0.10632 L 0.47715 0.12215 L 0.44974 0.07466 Z M 0.45502 0.0716 L 0.48244 0.11909 L 0.48244 0.08743 L 0.45502 0.0716 Z M 0.44745 0.11028 L 0.42003 0.12611 L 0.47486 0.12611 L 0.44745 0.11028 Z M 0.47486 -0.00305 L 0.44745 -0.01888 L 0.42003 -0.00305 L 0.47486 -0.00305 Z M 0.41774 0.00702 L 0.44516 0.05451 L 0.44516 0.02285 L 0.41774 0.00702 Z M 0.47715 0.00702 L 0.44974 0.02285 L 0.44974 0.05451 L 0.47715 0.00702 Z M 0.48244 0.01007 L 0.45502 0.05756 L 0.48244 0.04173 L 0.48244 0.01007 Z M 0.41245 0.01007 L 0.41245 0.04173 L 0.43987 0.05756 L 0.41245 0.01007 Z M 0.40787 0.04173 L 0.40787 0.01007 L 0.38045 0.05756 L 0.40787 0.04173 Z M 0.43758 0.06153 L 0.41016 0.0457 L 0.38274 0.06153 L 0.43758 0.06153 Z M 0.44745 0.01888 L 0.47486 0.00305 L 0.42003 0.00305 L 0.44745 0.01888 Z M 0.37516 -0.05451 L 0.37516 -0.02285 L 0.40258 -0.00702 L 0.37516 -0.05451 Z M 0.40787 -0.04173 L 0.38045 -0.05756 L 0.40787 -0.01007 L 0.40787 -0.04173 Z M 0.43987 -0.05756 L 0.41245 -0.04173 L 0.41245 -0.01007 L 0.43987 -0.05756 Z M 0.48244 -0.04173 L 0.45502 -0.05756 L 0.48244 -0.01007 L 0.48244 -0.04173 Z M 0.44974 -0.05451 L 0.44974 -0.02285 L 0.47715 -0.00702 L 0.44974 -0.05451 Z M 0.44516 -0.02285 L 0.44516 -0.05451 L 0.41774 -0.00702 L 0.44516 -0.02285 Z M 0.41016 -0.0457 L 0.43758 -0.06153 L 0.38274 -0.06153 L 0.41016 -0.0457 Z M 0.47486 -0.12611 L 0.42003 -0.12611 L 0.44745 -0.11028 L 0.47486 -0.12611 Z M 0.47715 -0.12215 L 0.44974 -0.10632 L 0.44974 -0.07466 L 0.47715 -0.12215 Z M 0.41245 -0.08743 L 0.43987 -0.0716 L 0.41245 -0.11909 L 0.41245 -0.08743 Z M 0.41774 -0.12215 L 0.44516 -0.07466 L 0.44516 -0.10632 L 0.41774 -0.12215 Z",
+                  "size": 262
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "pointOn",
+                  "point": "p1",
+                  "curve": "axis-y"
+                },
+                {
+                  "id": "k2",
+                  "type": "distanceY",
+                  "a": "origin",
+                  "b": "p1",
+                  "value": 16.25
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-c3gttxmr"
+            ]
+          },
+          {
+            "id": "gr-sv6san44",
+            "name": "Gravure 1",
+            "type": "engrave",
+            "params": {
+              "sketchId": "sk-tjbctcpm",
+              "depth": 0,
+              "mode": "fill"
+            },
+            "dependsOn": [
+              "sk-tjbctcpm"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-c7lmipky",
+        "name": "Pièce 20",
+        "color": "#e08a3c",
+        "visible": true,
+        "material": "pla",
+        "make": "std-pla-black",
+        "features": [
+          {
+            "id": "sk-de6tc75b",
+            "name": "Esquisse 1",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "YZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": -135,
+                  "y": 0
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": 135,
+                  "y": 0
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2"
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": 135,
+                  "y": 0
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": 135,
+                  "y": -223
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4"
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": 135,
+                  "y": -223
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": -135,
+                  "y": -223
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p5",
+                  "b": "p6"
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": -135,
+                  "y": -223
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": -135,
+                  "y": 0
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p7",
+                  "b": "p8"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "coincident",
+                  "a": "p2",
+                  "b": "p3"
+                },
+                {
+                  "id": "k2",
+                  "type": "coincident",
+                  "a": "p4",
+                  "b": "p5"
+                },
+                {
+                  "id": "k3",
+                  "type": "coincident",
+                  "a": "p6",
+                  "b": "p7"
+                },
+                {
+                  "id": "k4",
+                  "type": "coincident",
+                  "a": "p8",
+                  "b": "p1"
+                },
+                {
+                  "id": "k5",
+                  "type": "horizontal",
+                  "line": "l1"
+                },
+                {
+                  "id": "k6",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k7",
+                  "type": "vertical",
+                  "line": "l2"
+                },
+                {
+                  "id": "k8",
+                  "type": "vertical",
+                  "line": "l4"
+                },
+                {
+                  "id": "k9",
+                  "type": "pointOn",
+                  "point": "p1",
+                  "curve": "axis-x"
+                },
+                {
+                  "id": "k10",
+                  "type": "length",
+                  "line": "l1",
+                  "value": 270
+                },
+                {
+                  "id": "k11",
+                  "type": "length",
+                  "line": "l2",
+                  "value": 223
+                },
+                {
+                  "id": "k12",
+                  "type": "symmetric",
+                  "a": "p1",
+                  "b": "p2",
+                  "about": "axis-y"
+                }
+              ]
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "ex-ny1j76cz",
+            "name": "Extrusion 1",
+            "type": "extrude",
+            "params": {
+              "sketchId": "sk-de6tc75b",
+              "distance": 5,
+              "direction": "default"
+            },
+            "dependsOn": [
+              "sk-de6tc75b"
+            ]
+          },
+          {
+            "id": "fi-an1x52fi",
+            "name": "Congé 1",
+            "type": "fillet",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l4"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l1"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l1"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l3"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l4"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l3"
+                    }
+                  ]
+                }
+              ],
+              "radius": 8
+            },
+            "dependsOn": [
+              "ex-ny1j76cz"
+            ]
+          },
+          {
+            "id": "sk-3ex20dw2",
+            "name": "Esquisse 2",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "face",
+                "ref": {
+                  "featureId": "ex-ny1j76cz",
+                  "role": "end"
+                }
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": 135,
+                  "y": -223
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": 135,
+                  "y": 0
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "side",
+                          "entityId": "l2"
+                        },
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "end"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": -135,
+                  "y": 0
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": -135,
+                  "y": -223
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "side",
+                          "entityId": "l4"
+                        },
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "end"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": -135,
+                  "y": 0
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": -130,
+                  "y": 0
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p5",
+                  "b": "p6"
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": -130,
+                  "y": 0
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": -130,
+                  "y": -223
+                },
+                {
+                  "id": "l4",
+                  "type": "line",
+                  "a": "p7",
+                  "b": "p8"
+                },
+                {
+                  "id": "p9",
+                  "type": "point",
+                  "x": -130,
+                  "y": -223
+                },
+                {
+                  "id": "p10",
+                  "type": "point",
+                  "x": -135,
+                  "y": -223
+                },
+                {
+                  "id": "l5",
+                  "type": "line",
+                  "a": "p9",
+                  "b": "p10"
+                },
+                {
+                  "id": "p11",
+                  "type": "point",
+                  "x": -135,
+                  "y": -223
+                },
+                {
+                  "id": "p12",
+                  "type": "point",
+                  "x": -135,
+                  "y": 0
+                },
+                {
+                  "id": "l6",
+                  "type": "line",
+                  "a": "p11",
+                  "b": "p12"
+                },
+                {
+                  "id": "p13",
+                  "type": "point",
+                  "x": 135,
+                  "y": 0
+                },
+                {
+                  "id": "p14",
+                  "type": "point",
+                  "x": 130,
+                  "y": 0
+                },
+                {
+                  "id": "l7",
+                  "type": "line",
+                  "a": "p13",
+                  "b": "p14"
+                },
+                {
+                  "id": "p15",
+                  "type": "point",
+                  "x": 130,
+                  "y": 0
+                },
+                {
+                  "id": "p16",
+                  "type": "point",
+                  "x": 130,
+                  "y": -223
+                },
+                {
+                  "id": "l8",
+                  "type": "line",
+                  "a": "p15",
+                  "b": "p16"
+                },
+                {
+                  "id": "p17",
+                  "type": "point",
+                  "x": 130,
+                  "y": -223
+                },
+                {
+                  "id": "p18",
+                  "type": "point",
+                  "x": 135,
+                  "y": -223
+                },
+                {
+                  "id": "l9",
+                  "type": "line",
+                  "a": "p17",
+                  "b": "p18"
+                },
+                {
+                  "id": "p19",
+                  "type": "point",
+                  "x": 135,
+                  "y": -223
+                },
+                {
+                  "id": "p20",
+                  "type": "point",
+                  "x": 135,
+                  "y": 0
+                },
+                {
+                  "id": "l10",
+                  "type": "line",
+                  "a": "p19",
+                  "b": "p20"
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "coincident",
+                  "a": "p6",
+                  "b": "p7"
+                },
+                {
+                  "id": "k2",
+                  "type": "coincident",
+                  "a": "p8",
+                  "b": "p9"
+                },
+                {
+                  "id": "k3",
+                  "type": "coincident",
+                  "a": "p10",
+                  "b": "p11"
+                },
+                {
+                  "id": "k4",
+                  "type": "coincident",
+                  "a": "p12",
+                  "b": "p5"
+                },
+                {
+                  "id": "k5",
+                  "type": "horizontal",
+                  "line": "l3"
+                },
+                {
+                  "id": "k6",
+                  "type": "horizontal",
+                  "line": "l5"
+                },
+                {
+                  "id": "k7",
+                  "type": "vertical",
+                  "line": "l4"
+                },
+                {
+                  "id": "k8",
+                  "type": "vertical",
+                  "line": "l6"
+                },
+                {
+                  "id": "k9",
+                  "type": "coincident",
+                  "a": "p3",
+                  "b": "p5"
+                },
+                {
+                  "id": "k10",
+                  "type": "coincident",
+                  "a": "p14",
+                  "b": "p15"
+                },
+                {
+                  "id": "k11",
+                  "type": "coincident",
+                  "a": "p16",
+                  "b": "p17"
+                },
+                {
+                  "id": "k12",
+                  "type": "coincident",
+                  "a": "p18",
+                  "b": "p19"
+                },
+                {
+                  "id": "k13",
+                  "type": "coincident",
+                  "a": "p20",
+                  "b": "p13"
+                },
+                {
+                  "id": "k14",
+                  "type": "horizontal",
+                  "line": "l7"
+                },
+                {
+                  "id": "k15",
+                  "type": "horizontal",
+                  "line": "l9"
+                },
+                {
+                  "id": "k16",
+                  "type": "vertical",
+                  "line": "l8"
+                },
+                {
+                  "id": "k17",
+                  "type": "vertical",
+                  "line": "l10"
+                },
+                {
+                  "id": "k18",
+                  "type": "coincident",
+                  "a": "p2",
+                  "b": "p13"
+                },
+                {
+                  "id": "k19",
+                  "type": "coincident",
+                  "a": "p18",
+                  "b": "p1"
+                },
+                {
+                  "id": "k20",
+                  "type": "coincident",
+                  "a": "p10",
+                  "b": "p4"
+                },
+                {
+                  "id": "k21",
+                  "type": "length",
+                  "line": "l5",
+                  "value": 5
+                },
+                {
+                  "id": "k22",
+                  "type": "equal",
+                  "a": "l5",
+                  "b": "l9"
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-ny1j76cz"
+            ]
+          },
+          {
+            "id": "po-er89jqna",
+            "name": "Poche 1",
+            "type": "pocket",
+            "params": {
+              "sketchId": "sk-3ex20dw2",
+              "extent": {
+                "kind": "distance",
+                "distance": 2.5
+              },
+              "direction": "default"
+            },
+            "dependsOn": [
+              "sk-3ex20dw2"
+            ]
+          },
+          {
+            "id": "sk-1u71y9h9",
+            "name": "Esquisse 3",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "YZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": -2.5,
+                  "y": -208
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": -2.5,
+                  "y": -198
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2"
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": 2.5,
+                  "y": -198
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": 2.5,
+                  "y": -208
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4"
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": 0,
+                  "y": -198
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": 2.5,
+                  "y": -198
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": -2.5,
+                  "y": -198
+                },
+                {
+                  "id": "a1",
+                  "type": "arc",
+                  "center": "p5",
+                  "start": "p6",
+                  "end": "p7"
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": 0,
+                  "y": -208
+                },
+                {
+                  "id": "p9",
+                  "type": "point",
+                  "x": -2.5,
+                  "y": -208
+                },
+                {
+                  "id": "p10",
+                  "type": "point",
+                  "x": 2.5,
+                  "y": -208
+                },
+                {
+                  "id": "a2",
+                  "type": "arc",
+                  "center": "p8",
+                  "start": "p9",
+                  "end": "p10"
+                },
+                {
+                  "id": "p11",
+                  "type": "point",
+                  "x": -127,
+                  "y": -223
+                },
+                {
+                  "id": "p12",
+                  "type": "point",
+                  "x": 127,
+                  "y": -223
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p11",
+                  "b": "p12",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "start"
+                        },
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "side",
+                          "entityId": "l3"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p13",
+                  "type": "point",
+                  "x": 0,
+                  "y": -203
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "coincident",
+                  "a": "p2",
+                  "b": "p7"
+                },
+                {
+                  "id": "k2",
+                  "type": "coincident",
+                  "a": "p6",
+                  "b": "p3"
+                },
+                {
+                  "id": "k3",
+                  "type": "coincident",
+                  "a": "p4",
+                  "b": "p10"
+                },
+                {
+                  "id": "k4",
+                  "type": "coincident",
+                  "a": "p9",
+                  "b": "p1"
+                },
+                {
+                  "id": "k5",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a2"
+                },
+                {
+                  "id": "k6",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a1"
+                },
+                {
+                  "id": "k7",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a2"
+                },
+                {
+                  "id": "k8",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k9",
+                  "type": "equal",
+                  "a": "a2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k10",
+                  "type": "pointOn",
+                  "point": "p8",
+                  "curve": "axis-y"
+                },
+                {
+                  "id": "k11",
+                  "type": "pointOn",
+                  "point": "p5",
+                  "curve": "axis-y"
+                },
+                {
+                  "id": "k12",
+                  "type": "pointOn",
+                  "point": "p13",
+                  "curve": "axis-y"
+                },
+                {
+                  "id": "k13",
+                  "type": "symmetric",
+                  "a": "p8",
+                  "b": "p5",
+                  "about": "p13"
+                },
+                {
+                  "id": "k14",
+                  "type": "pointLineDistance",
+                  "point": "p13",
+                  "line": "l3",
+                  "value": 20
+                },
+                {
+                  "id": "k15",
+                  "type": "pointLineDistance",
+                  "point": "p2",
+                  "line": "l2",
+                  "value": 5
+                },
+                {
+                  "id": "k16",
+                  "type": "length",
+                  "line": "l2",
+                  "value": 10
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-ny1j76cz"
+            ]
+          },
+          {
+            "id": "po-se63slal",
+            "name": "Poche 2",
+            "type": "pocket",
+            "params": {
+              "sketchId": "sk-1u71y9h9",
+              "extent": {
+                "kind": "throughAll"
+              },
+              "direction": "reversed"
+            },
+            "dependsOn": [
+              "sk-1u71y9h9"
+            ]
+          },
+          {
+            "id": "pa-hhks9t44",
+            "name": "Répétition 1",
+            "type": "pattern",
+            "params": {
+              "sourceId": "po-se63slal",
+              "kind": "linear",
+              "axis": {
+                "kind": "axis",
+                "axis": "Y"
+              },
+              "count": 4,
+              "spacing": 40,
+              "angle": 360,
+              "reversed": false,
+              "second": {
+                "axis": {
+                  "kind": "axis",
+                  "axis": "Z"
+                },
+                "count": 5,
+                "spacing": 40,
+                "reversed": false
+              }
+            },
+            "dependsOn": [
+              "po-se63slal"
+            ]
+          },
+          {
+            "id": "sk-p1wpkow9",
+            "name": "Esquisse 4",
+            "type": "sketch",
+            "visible": false,
+            "params": {
+              "support": {
+                "kind": "plane",
+                "plane": "YZ",
+                "offset": 0
+              },
+              "entities": [
+                {
+                  "id": "p1",
+                  "type": "point",
+                  "x": 17.5,
+                  "y": -228
+                },
+                {
+                  "id": "p2",
+                  "type": "point",
+                  "x": 17.5,
+                  "y": -218
+                },
+                {
+                  "id": "l1",
+                  "type": "line",
+                  "a": "p1",
+                  "b": "p2"
+                },
+                {
+                  "id": "p3",
+                  "type": "point",
+                  "x": 22.5,
+                  "y": -218
+                },
+                {
+                  "id": "p4",
+                  "type": "point",
+                  "x": 22.5,
+                  "y": -228
+                },
+                {
+                  "id": "l2",
+                  "type": "line",
+                  "a": "p3",
+                  "b": "p4"
+                },
+                {
+                  "id": "p5",
+                  "type": "point",
+                  "x": 20,
+                  "y": -218
+                },
+                {
+                  "id": "p6",
+                  "type": "point",
+                  "x": 22.5,
+                  "y": -218
+                },
+                {
+                  "id": "p7",
+                  "type": "point",
+                  "x": 17.5,
+                  "y": -218
+                },
+                {
+                  "id": "a1",
+                  "type": "arc",
+                  "center": "p5",
+                  "start": "p6",
+                  "end": "p7"
+                },
+                {
+                  "id": "p8",
+                  "type": "point",
+                  "x": 20,
+                  "y": -228
+                },
+                {
+                  "id": "p9",
+                  "type": "point",
+                  "x": 17.5,
+                  "y": -228
+                },
+                {
+                  "id": "p10",
+                  "type": "point",
+                  "x": 22.5,
+                  "y": -228
+                },
+                {
+                  "id": "a2",
+                  "type": "arc",
+                  "center": "p8",
+                  "start": "p9",
+                  "end": "p10"
+                },
+                {
+                  "id": "p11",
+                  "type": "point",
+                  "x": 20,
+                  "y": -223
+                },
+                {
+                  "id": "p12",
+                  "type": "point",
+                  "x": -127,
+                  "y": -223
+                },
+                {
+                  "id": "p13",
+                  "type": "point",
+                  "x": 127,
+                  "y": -223
+                },
+                {
+                  "id": "l3",
+                  "type": "line",
+                  "a": "p12",
+                  "b": "p13",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "start"
+                        },
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "side",
+                          "entityId": "l3"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "p14",
+                  "type": "point",
+                  "x": 0,
+                  "y": -208
+                },
+                {
+                  "id": "p15",
+                  "type": "point",
+                  "x": -2.5,
+                  "y": -208
+                },
+                {
+                  "id": "p16",
+                  "type": "point",
+                  "x": 2.5,
+                  "y": -208
+                },
+                {
+                  "id": "a3",
+                  "type": "arc",
+                  "center": "p14",
+                  "start": "p15",
+                  "end": "p16",
+                  "reference": {
+                    "edge": {
+                      "faces": [
+                        {
+                          "featureId": "ex-ny1j76cz",
+                          "role": "start"
+                        },
+                        {
+                          "featureId": "po-se63slal",
+                          "role": "side",
+                          "entityId": "a2"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "constraints": [
+                {
+                  "id": "k1",
+                  "type": "coincident",
+                  "a": "p2",
+                  "b": "p7"
+                },
+                {
+                  "id": "k2",
+                  "type": "coincident",
+                  "a": "p6",
+                  "b": "p3"
+                },
+                {
+                  "id": "k3",
+                  "type": "coincident",
+                  "a": "p4",
+                  "b": "p10"
+                },
+                {
+                  "id": "k4",
+                  "type": "coincident",
+                  "a": "p9",
+                  "b": "p1"
+                },
+                {
+                  "id": "k5",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a2"
+                },
+                {
+                  "id": "k6",
+                  "type": "tangent",
+                  "a": "l1",
+                  "b": "a1"
+                },
+                {
+                  "id": "k7",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a2"
+                },
+                {
+                  "id": "k8",
+                  "type": "tangent",
+                  "a": "l2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k9",
+                  "type": "equal",
+                  "a": "a2",
+                  "b": "a1"
+                },
+                {
+                  "id": "k10",
+                  "type": "pointLineDistance",
+                  "point": "p1",
+                  "line": "l2",
+                  "value": 5
+                },
+                {
+                  "id": "k11",
+                  "type": "length",
+                  "line": "l2",
+                  "value": 10
+                },
+                {
+                  "id": "k12",
+                  "type": "vertical",
+                  "line": "l2"
+                },
+                {
+                  "id": "k13",
+                  "type": "symmetric",
+                  "a": "p8",
+                  "b": "p5",
+                  "about": "p11"
+                },
+                {
+                  "id": "k14",
+                  "type": "pointOn",
+                  "point": "p11",
+                  "curve": "l3"
+                },
+                {
+                  "id": "k15",
+                  "type": "distanceX",
+                  "a": "p14",
+                  "b": "p5",
+                  "value": 20
+                }
+              ]
+            },
+            "dependsOn": [
+              "ex-ny1j76cz",
+              "po-se63slal"
+            ]
+          },
+          {
+            "id": "po-9ape6snw",
+            "name": "Poche 3",
+            "type": "pocket",
+            "params": {
+              "sketchId": "sk-p1wpkow9",
+              "extent": {
+                "kind": "throughAll"
+              },
+              "direction": "reversed"
+            },
+            "dependsOn": [
+              "sk-p1wpkow9"
+            ]
+          },
+          {
+            "id": "pa-nw1miwx8",
+            "name": "Répétition 2",
+            "type": "pattern",
+            "params": {
+              "sourceId": "po-9ape6snw",
+              "kind": "linear",
+              "axis": {
+                "kind": "axis",
+                "axis": "Y"
+              },
+              "count": 3,
+              "spacing": 40,
+              "angle": 360,
+              "reversed": false,
+              "second": {
+                "axis": {
+                  "kind": "axis",
+                  "axis": "Z"
+                },
+                "count": 6,
+                "spacing": 40,
+                "reversed": false
+              }
+            },
+            "dependsOn": [
+              "po-9ape6snw"
+            ]
+          },
+          {
+            "id": "fi-9gbpii7j",
+            "name": "Congé 2",
+            "type": "fillet",
+            "params": {
+              "edges": [
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 2
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "po-9ape6snw",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "po-se63slal",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 2
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 3
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 5
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 4
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 3
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 4
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 5
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 6
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 7
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 8
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 7
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 6
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 8
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 9
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 10
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 11
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 11
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 10
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 9
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l3"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "fi-an1x52fi",
+                      "role": "blend",
+                      "index": 2
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "fi-an1x52fi",
+                      "role": "blend",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l1"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "fi-an1x52fi",
+                      "role": "blend",
+                      "index": 0
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "side",
+                      "entityId": "l4"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "fi-an1x52fi",
+                      "role": "blend",
+                      "index": 3
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 12
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 13
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 18
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 18
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 18
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 14
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 19
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 19
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 19
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a2",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "a1",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "start"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 17
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 2
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "po-9ape6snw",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 3
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 2
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 1
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "po-se63slal",
+                      "role": "side",
+                      "entityId": "l2"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 3
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 4
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 5
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 4
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 6
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 5
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 7
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 8
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 7
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 6
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 11
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 10
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 9
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 8
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 9
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 10
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 11
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 15
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 14
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 13
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 12
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 12
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 13
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 14
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 19
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 18
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l2",
+                      "index": 17
+                    },
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-hhks9t44",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 16
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 15
+                    }
+                  ]
+                },
+                {
+                  "faces": [
+                    {
+                      "featureId": "ex-ny1j76cz",
+                      "role": "end"
+                    },
+                    {
+                      "featureId": "pa-nw1miwx8",
+                      "role": "side",
+                      "entityId": "l1",
+                      "index": 16
+                    }
+                  ]
+                }
+              ],
+              "radius": 1
+            },
+            "dependsOn": [
+              "ex-ny1j76cz",
+              "pa-nw1miwx8",
+              "po-9ape6snw",
+              "po-se63slal",
+              "pa-hhks9t44",
+              "fi-an1x52fi"
             ]
           }
         ]
@@ -24844,6 +29067,7 @@
           }
         },
         {
+          "id": "in-y32l9dv9",
           "partId": "part-01xpl35p",
           "name": "Façade 2U ArticFAN 80mm",
           "position": {
@@ -24851,11 +29075,30 @@
             "y": 358,
             "z": 0
           },
-          "id": "in-y32l9dv9",
           "rotation": {
             "x": 0,
             "y": 0,
             "z": 180
+          }
+        },
+        {
+          "id": "in-kvp1wp79",
+          "partId": "part-77kn9793",
+          "name": "Façade 1U",
+          "position": {
+            "x": 272,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "id": "in-h841f75f",
+          "partId": "part-c7lmipky",
+          "name": "Pièce 20",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
           }
         }
       ],
@@ -25285,7 +29528,7 @@
               }
             }
           },
-          "flip": true,
+          "flip": false,
           "angle": 0,
           "offset": 0
         },
@@ -25323,7 +29566,7 @@
               }
             }
           },
-          "flip": true,
+          "flip": false,
           "angle": 0,
           "offset": 0
         },
@@ -25361,7 +29604,7 @@
               }
             }
           },
-          "flip": true,
+          "flip": false,
           "angle": 0,
           "offset": 0
         },
@@ -25399,7 +29642,7 @@
               }
             }
           },
-          "flip": true,
+          "flip": false,
           "angle": 0,
           "offset": 0
         },
@@ -25462,6 +29705,8 @@
           "offset": 0
         },
         {
+          "id": "jt-ulf9jxwy",
+          "name": "Liaison 19",
           "kind": "planar",
           "moving": {
             "instanceId": "in-y32l9dv9",
@@ -25492,12 +29737,12 @@
           "flip": true,
           "angle": 0,
           "offset": 0,
-          "id": "jt-ulf9jxwy",
-          "name": "Liaison 19",
           "slideX": -27.93,
           "slideY": -60.53
         },
         {
+          "id": "jt-0o0fu2et",
+          "name": "Liaison 20",
           "kind": "planar",
           "moving": {
             "instanceId": "in-y32l9dv9",
@@ -25526,9 +29771,139 @@
           },
           "flip": false,
           "angle": 0,
+          "offset": 0
+        },
+        {
+          "id": "jt-xfbjtge3",
+          "name": "Liaison 21",
+          "kind": "fixed",
+          "moving": {
+            "instanceId": "in-kvp1wp79",
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "ex-c3gttxmr",
+                "role": "side",
+                "entityId": "l1"
+              }
+            }
+          },
+          "base": {
+            "instanceId": "in-br3m6p8u",
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "ex-wy89c7hz",
+                "role": "side",
+                "entityId": "l3"
+              }
+            }
+          },
+          "flip": false,
+          "angle": 0,
+          "offset": 0
+        },
+        {
+          "id": "jt-id5326kt",
+          "name": "Liaison 22",
+          "kind": "planar",
+          "moving": {
+            "instanceId": "in-h841f75f",
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "ex-ny1j76cz",
+                "role": "side",
+                "entityId": "l1"
+              }
+            }
+          },
+          "base": {
+            "instanceId": "in-2nrn41ek",
+            "member": [
+              "in-gjx9zoqp"
+            ],
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "bm-ipwi8r8i",
+                "role": "side",
+                "entityId": "b13"
+              }
+            }
+          },
+          "flip": false,
+          "angle": -0.00010976922329262854,
           "offset": 0,
-          "id": "jt-0o0fu2et",
-          "name": "Liaison 20"
+          "slideX": -0.9479261850991577,
+          "slideY": 0.0004393450960929894
+        },
+        {
+          "id": "jt-ed9xeb74",
+          "name": "Liaison 23",
+          "kind": "planar",
+          "moving": {
+            "instanceId": "in-h841f75f",
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "ex-ny1j76cz",
+                "role": "start"
+              }
+            }
+          },
+          "base": {
+            "instanceId": "in-2nrn41ek",
+            "member": [
+              "in-yf25r8o7",
+              "in-vw607jay"
+            ],
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "bm-p9xo32ri",
+                "role": "side",
+                "entityId": "b39"
+              }
+            }
+          },
+          "flip": true,
+          "angle": 0,
+          "offset": 0
+        },
+        {
+          "id": "jt-0vxn7db4",
+          "name": "Liaison 24",
+          "kind": "planar",
+          "moving": {
+            "instanceId": "in-h841f75f",
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "ex-ny1j76cz",
+                "role": "side",
+                "entityId": "l4"
+              }
+            }
+          },
+          "base": {
+            "instanceId": "in-2nrn41ek",
+            "member": [
+              "in-yf25r8o7",
+              "in-vw607jay"
+            ],
+            "lcs": {
+              "kind": "face",
+              "face": {
+                "featureId": "bm-p9xo32ri",
+                "role": "side",
+                "entityId": "b38"
+              }
+            }
+          },
+          "flip": false,
+          "angle": 0,
+          "offset": 0
         }
       ],
       "fasteners": [
@@ -27316,7 +31691,7 @@
                 }
               }
             },
-            "flip": true,
+            "flip": false,
             "angle": 0,
             "offset": 0
           },
@@ -27363,7 +31738,7 @@
                 }
               }
             },
-            "flip": true,
+            "flip": false,
             "angle": 0,
             "offset": 0
           },
@@ -27410,7 +31785,7 @@
                 }
               }
             },
-            "flip": true,
+            "flip": false,
             "angle": 0,
             "offset": 0
           },
@@ -27457,7 +31832,7 @@
                 }
               }
             },
-            "flip": true,
+            "flip": false,
             "angle": 0,
             "offset": 0
           }
@@ -28034,6 +32409,26 @@
                 "scale": 100,
                 "downFace": {
                   "featureId": "ex-sfcds5le",
+                  "role": "end"
+                },
+                "downNormal": {
+                  "x": 0,
+                  "y": -1,
+                  "z": 0
+                }
+              }
+            ]
+          },
+          {
+            "id": "plate-12",
+            "name": "Plateau 12",
+            "items": [
+              {
+                "partId": "part-77kn9793",
+                "copies": 1,
+                "scale": 100,
+                "downFace": {
+                  "featureId": "ex-c3gttxmr",
                   "role": "end"
                 },
                 "downNormal": {
